@@ -5,5 +5,5 @@ This is a sample script that complies with the ConcePTION data pipeline recommen
 ## Table of contents
 1. [Sample protocol](https://github.com/IMI-ConcePTION/sample-script/wiki/Sample-protocol)
 2. [Structure of the script](https://github.com/IMI-ConcePTION/sample-script/wiki/Structure-of-the-script)
-3. Data model of the output
+3. [Data model of the output](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output)
 4. Data model of intermediate datasets
