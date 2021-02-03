@@ -5,5 +5,5 @@ A ConcePTION script is composed by
 * the folder p_macro, including functions developed by the ConcePTION Project and collaborators
 * the folder p_steps, including the sequence of steps that execute the script.
 
-Each step is a short R program, that has some input datasets and parameters, and some output datasets. The input datasets are either tables of the CDM, or output datasets from previous steps.
+Each step is a short R program, that has some input datasets and parameters, and some output datasets. The input datasets of a step are either tables of the CDM, or output datasets from previous steps.
 
