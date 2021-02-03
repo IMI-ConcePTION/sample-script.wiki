@@ -1,1 +1,9 @@
 # Description of this sample script
+
+This is a sample script that complies with the ConcePTION data pipeline recommendations, as described in the [Deliverable 7.5](https://www.imi-conception.eu/wp-content/uploads/2020/10/ConcePTION-D7.5-Report-on-existing-common-data-models-and-proposals-for-ConcePTION.pdf).
+
+Table of contents
+1. Sample protocol
+2. Structure of the script
+3. Data model of the output
+4. Data model of intermediate datasets
