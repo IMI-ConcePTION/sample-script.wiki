@@ -8,3 +8,6 @@ This is a sample script that complies with the ConcePTION data pipeline recommen
 3. [Data model of the output](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output)
 4. [Data model of intermediate datasets](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets)
 5. [Actions in each step](https://github.com/IMI-ConcePTION/sample-script/wiki/Actions-in-the-steps)
+6. [Parameters](https://github.com/IMI-ConcePTION/sample-script/wiki/Parameters)
+
+
