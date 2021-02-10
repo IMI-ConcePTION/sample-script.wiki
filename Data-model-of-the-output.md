@@ -1,6 +1,5 @@
 Data model of the output
-\begin{table}[ht]
-	
+\begin{table}[ht]	
 	\label{GP_table}
 	\centering
 	\begin{tabular}{|r|r|r|r|r|r|r|}
