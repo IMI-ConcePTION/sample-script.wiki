@@ -20,3 +20,9 @@ In this step the function CreateSpells is used. It takes as input a dataset with
 
 In this step a dataset for each pair concept set-year, containing code counts is created
 
+# step 03
+  **input**: PERSONS, D3_output_spells_category, D3_output_spells_overlap
+
+ **output**: D3_selection_criteria
+
+
