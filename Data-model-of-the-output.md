@@ -11,7 +11,7 @@ D3_beyond_HOSP_PC_components_outcome.csv
 
 <table>
 <caption>
-<p>D3_beyond_HOSP_PC_components_outcome.csv</p>
+<p>[D3_beyond_HOSP_PC_components_outcome.csv]()</p>
 </caption>
 <thead>
 <tr><th> Variable name </th><th> Description </th><th> Vocabulary </th><th> Format </th><th> Notes </th></tr>
