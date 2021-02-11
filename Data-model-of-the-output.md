@@ -110,6 +110,7 @@ number: number in according with algB</td><td>	integer</td><td>	</td></tr>
 #### D4_descriptive_dataset_age.csv
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)
+
 Descriptive of age at study entry, for all the population
 <table>
 <thead>
@@ -164,6 +165,7 @@ Occurrences of agebands at study entry, for all the population
 #### D4_descriptive_dataset_covariate.csv
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)
+
 Occurrences of covariates*** at study entry, in all the population
 <table>
 <thead>
