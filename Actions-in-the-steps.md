@@ -33,3 +33,86 @@ In this step the selection criteria to selected the study population are created
  **output**: flowchart,  D4_study_population
 
 In this step the selection criteria are applied to select the study population.
+
+# step 5_01
+  **input**: concept set datasets of outcomes (narrow and broad), D4_study_population
+
+ **output**: for each outcome OUTCOME, D3_components_ OUTCOME and D3_events_ OUTCOME
+
+In this step ...
+
+# step 5_02
+
+  **input**: D4_study_population, concept set datasets of covariates (plus the six concept sets of the three outcomes CAD, MYOCARD and HF which form the covariate CV): "CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE"
+
+ **output**:  D3_study_population_covariates
+
+In this step ...
+
+# step 5_03
+
+  **input**: D4_study_population, D3_study_population_covariates
+
+ **output**: D4_study_population_cov
+
+In this step ...
+
+# step 5_04
+
+  **input**: D4_study_population, D3_events_ OUTCOME for each outcome, named OUTCOME
+
+ **output**:D3_beyond_HOSP_PC_components_ OUTCOME
+
+In this step ...
+
+# step 5_05
+
+  **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE",”IMMUNOSUPPRESSANTS”)
+
+ **output**: D3_study_population_DP.RData
+
+In this step ...
+
+# step 5_06
+
+  **input**:D3_study_population_covariates , D3_study_population_DP
+
+ **output**: D3_study_population_cov_ALL
+
+In this step ...
+
+In this step ...
+
+# step 6_01
+
+  **input**: D4_study_population_cov
+
+ **output**: D4_descriptive_dataset_covariate, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80), D4_descriptive_dataset_entry_year
+
+In this step ...
+
+# step 6_02
+
+  **input**: D3_study_population_cov_ALL
+
+ **output**: D4_descriptive_dataset_covariate_ALL 
+
+In this step ...
+
+# step 6_03
+
+  **input**: for each outcome D3_components_ OUTCOME
+
+ **output**: D4_algorithm_comparison_OUTCOME 
+
+
+In this step ...
+
+# step 6_04
+
+  **input**: D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes OUTCOME; conceptsets for CONTROL_events
+
+ **output**: D3_events_ALL_OUTCOMES, list_outcomes_observed
+
+In this step ...
+
