@@ -25,4 +25,11 @@ In this step a dataset for each pair concept set-year, containing code counts is
 
  **output**: D3_selection_criteria
 
+In this step the selection criteria to selected the study population are created.
 
+# step 04
+  **input**: D3_selection_criteria
+
+ **output**: flowchart,  D4_study_population
+
+In this step the selection criteria are applied to select the study population.
