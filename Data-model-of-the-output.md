@@ -1,4 +1,4 @@
-### Data model of the output
+## Data model of the output
 <ul>
 <li><a href="#t1">D3_beyond_HOSP_PC_components_outcome.csv</a></li>
 <li><a href="#t2">D4_outcome_typecode_countsYEAR.csv</a></li>
@@ -10,8 +10,12 @@
 <li><a href="#t8">D4_persontime_ALL_OUTCOMES_year.csv</a></li>
 <li><a href="#t9">FlowChart.csv</a></li>
 </ul>
+<a name="t1"></a><hr />
+<br>
+<br>
+<br>
 
-<a name="t1"></a>D3_beyond_HOSP_PC_components_outcome.csv
+#### D3_beyond_HOSP_PC_components_outcome.csv
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_AKI.csv)
 
@@ -31,11 +35,18 @@ For each outcome* this table counts the subjects who are picked by whichever com
 </tbody>
 </table>
 *outcome may be equal to: ALI, AKI, MYOCARD
+
 <br>
-</p>
+<br>
+<br>
+<a name="t2"></a><hr />
+<br>
+<br>
+<br>
 
+#### D4_conceptset_typecode_countsYEAR.csv
 
-<a name="t2"></a>[D4_conceptset_typecode_countsYEAR.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_AKI_narrowcode_counts2017.csv)
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_AKI_narrowcode_counts2017.csv)
 
 For each conceptset**, for each type (among narrow and possible), for each YEAR in the study period, this table counts the occurrence of each code, stratified per meaning
 <table>
@@ -49,11 +60,17 @@ For each conceptset**, for each type (among narrow and possible), for each YEAR 
 </tbody>
 </table>
 ** conceptset_type may be COVCOPD, COVHIV, COVCKD, CAD_narrow, CAD_possible, HF_narrow, HF_possible, DP_CVD, DP_COVHIV, DP_COVCKD, DP_COVCOPD, DP_COVDIAB
+<br>
+<br>
+<br>
+<a name="t3"></a><hr />
+<br>
+<br>
+<br>
 
+#### D4_algorithm_comparison_outcome.csv
 
-
-
-<a name="t3"></a>[D4_algorithm_comparison_outcome.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)
 
 As in the SAP
 <table>
@@ -80,8 +97,17 @@ number: number in according with algB</td><td>	integer</td><td>	</td></tr>
 </table>
 *outcome may be equal to: ALI, AKI, MYOCARD
 
+<br>
+<br>
+<br>
+<a name="t4"></a><hr />
+<br>
+<br>
+<br>
 
-<a name="t4"></a>[D4_descriptive_dataset_age.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)
+#### D4_descriptive_dataset_age.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)
 Descriptive of age at study entry, for all the population
 <table>
 <thead>
@@ -100,7 +126,17 @@ Max: maximum of age distribution</td><td>	string</td><td>	</td></tr>
 </tbody>
 </table>
 
-<a name="t5"></a>[D4_descriptive_dataset_ageband.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)
+<br>
+<br>
+<br>
+<a name="t5"></a><hr />
+<br>
+<br>
+<br>
+
+#### D4_descriptive_dataset_ageband.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)
 
 Occurrences of agebands at study entry, for all the population
 <table>
@@ -115,7 +151,17 @@ Occurrences of agebands at study entry, for all the population
 </tbody>
 </table>
 
-<a name="t6"></a>[D4_descriptive_dataset_covariate.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)
+<br>
+<br>
+<br>
+<a name="t6"></a><hr />
+<br>
+<br>
+<br>
+
+#### D4_descriptive_dataset_covariate.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)
 Occurrences of covariates*** at study entry, in all the population
 <table>
 <thead>
@@ -128,7 +174,17 @@ Occurrences of covariates*** at study entry, in all the population
 </table>
 *** covariate may be CV, COVCOPD, COVHIV, COVCKD, COVDIAB
 
-<a name="t7"></a>[D4_descriptive_dataset_covariate_ALL.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate_ALL.csv)
+<br>
+<br>
+<br>
+<a name="t7"></a><hr />
+<br>
+<br>
+<br>
+
+#### D4_descriptive_dataset_covariate_ALL.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate_ALL.csv)
 
 Occurrences of all covariates*** and its combination at study entry, in all the population
 <table>
@@ -146,7 +202,17 @@ Occurrences of all covariates*** and its combination at study entry, in all the 
 
 *** covariate may be CV, COVCOPD, COVHIV, COVCKD, COVDIAB
 
-<a name="t8"></a>[D4_persontime_ALL_OUTCOMES_year.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv)
+<br>
+<br>
+<br>
+<a name="t8"></a><hr />
+<br>
+<br>
+<br>
+
+#### D4_persontime_ALL_OUTCOMES_year.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv)
 
 <table>
 <thead>
@@ -165,7 +231,17 @@ Occurrences of all covariates*** and its combination at study entry, in all the 
 *outcome may be equal to: ALI, AKI, MYOCARD
 
 
-<a name="t9"></a> [FlowChart.csv](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)
+<br>
+<br>
+<br>
+<a name="t9"></a> <hr />
+<br>
+<br>
+<br>
+
+#### FlowChart.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)
 
 Every row refers to an exclusion criterion
 <table>
@@ -192,3 +268,8 @@ Every row refers to an exclusion criterion
 <tr><td>N</td><td>	Number of people with the corresponding combination of the previous variables</td><td>	</td><td>	integer</td><td>	</td></tr>
 </tbody>
 </table>
+
+<br>
+<br>
+<br>
+<hr />
