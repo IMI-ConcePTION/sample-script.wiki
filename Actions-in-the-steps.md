@@ -39,7 +39,7 @@ In this step the selection criteria are applied to select the study population.
 
  **output**: for each outcome OUTCOME, D3_components_ OUTCOME and D3_events_ OUTCOME
 
-In this step ...
+In this step components for narrow and broad concept sets, for HOSP and PC meanings, are created
 
 # step 5_02
 
@@ -47,7 +47,7 @@ In this step ...
 
  **output**:  D3_study_population_covariates
 
-In this step ...
+In this step information on covariates are added through merge to the study population
 
 # step 5_03
 
@@ -55,7 +55,7 @@ In this step ...
 
  **output**: D4_study_population_cov
 
-In this step ...
+In this step age and age band are computed and added to the D3_study_population_covariates dataset
 
 # step 5_04
 
@@ -63,15 +63,15 @@ In this step ...
 
  **output**:D3_beyond_HOSP_PC_components_ OUTCOME
 
-In this step ...
+In this step outcomes are splitted in components, beyond those included in HOSP and PC that are involved in D3_components_ OUTCOME ????
 
 # step 5_05
 
   **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE",”IMMUNOSUPPRESSANTS”)
 
- **output**: D3_study_population_DP.RData
+ **output**: D3_study_population_DP
 
-In this step ...
+In this step for each subject in the study population a covariate for each drug proxy in DRUGS_conceptssets is created if there are at least 2 records during 365 days of lookback.
 
 # step 5_06
 
@@ -79,9 +79,8 @@ In this step ...
 
  **output**: D3_study_population_cov_ALL
 
-In this step ...
+In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_population_DP, are merged and for all covariates (drugs or diagnosis) a binary variable cov,"_either_DX_or_DP" is created ?
 
-In this step ...
 
 # step 6_01
 
@@ -89,7 +88,7 @@ In this step ...
 
  **output**: D4_descriptive_dataset_covariate, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80), D4_descriptive_dataset_entry_year
 
-In this step ...
+In this step 3 descriptive tables are produced, describing age ageband and covariates distribution.
 
 # step 6_02
 
@@ -97,7 +96,7 @@ In this step ...
 
  **output**: D4_descriptive_dataset_covariate_ALL 
 
-In this step ...
+In this step a descriptive tables with all the covariates is produced.
 
 # step 6_03
 
@@ -106,7 +105,7 @@ In this step ...
  **output**: D4_algorithm_comparison_OUTCOME 
 
 
-In this step ...
+In this step are created component datasets and figures for each outcome
 
 # step 6_04
 
@@ -114,5 +113,5 @@ In this step ...
 
  **output**: D3_events_ALL_OUTCOMES, list_outcomes_observed
 
-In this step ...
+In this step a dataset containing persontime computations for all outcomes is produced.
 
