@@ -1,4 +1,6 @@
 ## Data model of the output
+<br>
+
 <ul>
 <li><a href="#t1">D3_beyond_HOSP_PC_components_outcome.csv</a></li>
 <li><a href="#t2">D4_outcome_typecode_countsYEAR.csv</a></li>
