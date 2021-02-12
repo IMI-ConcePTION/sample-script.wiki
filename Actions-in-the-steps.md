@@ -13,7 +13,7 @@ Each dataset contains the records of the input tables that match the correspondi
 
 In this step the function CreateSpells is used. It takes as input a dataset with multiple time windows per unit of observation (OBSERVATION_PERIODS). The purpose of the function is creating a dataset where the time windows of the each person are disjoint
 
-# step 02
+# step_02 T2.2 count codes
  **input**: concept set datasets
 
  **output**: for each concept set XXX, for each year YYYY in 2017-2020, a dataset named D4_XXXcode_countsYYYY 
