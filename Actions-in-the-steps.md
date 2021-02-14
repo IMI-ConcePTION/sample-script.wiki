@@ -82,23 +82,16 @@ In this step for each subject in the study population a covariate for each drug 
 In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_population_DP, are merged and for all covariates (drugs or diagnosis) a binary variable cov,"_either_DX_or_DP" is created ?
 
 
-# step 6_01
+# step 6_01 T3 aggregate baseline characteristics
 
-  **input**: D4_study_population_cov
+  **input**: D4_study_population_cov, D3_study_population_cov_ALL
 
- **output**: D4_descriptive_dataset_covariate, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80), D4_descriptive_dataset_entry_year
+ **output**: D4_descriptive_dataset_covariate, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80), D4_descriptive_dataset_entry_year,D4_descriptive_dataset_covariate_ALL 
 
-In this step 3 descriptive tables are produced, describing age ageband and covariates distribution.
+In this step 4 descriptive tables are produced, describing age ageband,year and covariates distribution.
 
-# step 6_02
 
-  **input**: D3_study_population_cov_ALL
-
- **output**: D4_descriptive_dataset_covariate_ALL 
-
-In this step a descriptive tables with all the covariates is produced.
-
-# step 6_03
+# step 6_02 T3 apply component strategy
 
   **input**: for each outcome D3_components_ OUTCOME
 
@@ -107,7 +100,7 @@ In this step a descriptive tables with all the covariates is produced.
 
 In this step are created component datasets and figures for each outcome
 
-# step 6_04
+# step 6_03 T3 create person time
 
   **input**: D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes OUTCOME; conceptsets for CONTROL_events
 
