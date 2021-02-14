@@ -8,15 +8,15 @@
 <li><a href="#t4">D4_descriptive_dataset_age.csv</a></li>
 <li><a href="#t5">D4_descriptive_dataset_ageband.csv</a></li>
 <li><a href="#t6">D4_descriptive_dataset_covariate.csv</a></li>
-<li><a href="#t8">D4_persontime_ALL_OUTCOMES_year.csv</a></li>
-<li><a href="#t9">FlowChart.csv</a></li>
+<li><a href="#t7">D4_persontime_ALL_OUTCOMES_year.csv</a></li>
+<li><a href="#t8">FlowChart.csv</a></li>
 </ul>
 <a name="t1"></a><hr />
 <br>
 <br>
 <br>
 
- D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv
+ D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv:
 
 For each outcome* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
 
@@ -44,7 +44,7 @@ For each outcome* this table counts the subjects who are picked by whichever com
 <br>
 <br>
 
- D4_<i>OUTCOME</i>_<i>TYPECODE</i>_counts<i>YEAR</i>.csv
+ D4_<i>OUTCOME</i>_<i>TYPECODE</i>_counts<i>YEAR</i>.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_AKI_narrowcode_counts2017.csv)-->
 
@@ -71,7 +71,7 @@ For each conceptset**, for each type (among narrow and possible), for each YEAR 
 <br>
 <br>
 
- D4_algorithm_comparison_<i>OUTCOME</i>.csv
+ D4_algorithm_comparison_<i>OUTCOME</i>.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)-->
 
@@ -125,7 +125,7 @@ number: number in according with algB</td><td>	Number of algorithm corresponding
 <br>
 <br>
 
- D4_descriptive_dataset_age.csv
+ D4_descriptive_dataset_age.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)-->
 
@@ -156,7 +156,7 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
 <br>
 <br>
 
- D4_descriptive_dataset_ageband.csv
+ D4_descriptive_dataset_ageband.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)-->
 
@@ -181,7 +181,7 @@ Occurrences of agebands at study entry, for all the population
 <br>
 <br>
 
- D4_descriptive_dataset_covariate.csv
+ D4_descriptive_dataset_covariate.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)-->
 
@@ -210,7 +210,7 @@ Occurrences of covariates*** at study entry, in all the population
 <br>
 
 
- D4_persontime_ALL_OUTCOMES_year.csv
+ D4_persontime_ALL_OUTCOMES_year.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv)-->
 
@@ -236,12 +236,12 @@ Occurrences of covariates*** at study entry, in all the population
 <br>
 <br>
 <br>
-<a name="t9"></a> <hr />
+<a name="t8"></a> <hr />
 <br>
 <br>
 <br>
 
- FlowChart.csv
+ FlowChart.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)-->
 
