@@ -49,7 +49,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 ** <I>TYPE</I> may be equal to: narrow or broad
 
 
-<a href="#inter_list"> Data model of intermediate datasets </a> 
+<a href="#inter_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -101,7 +101,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 *<I>OUTCOME</I> may be equal to: ALI, AKI, MYOCARD <br>
 ** <I>TYPE</I> may be equal to: narrow or broad
 
-<a href="#inter_list"> Data model of intermediate datasets </a> 
+<a href="#inter_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -155,7 +155,7 @@ Unit of observation: all PERSONS
 </tbody>
 </table>
 
-<a href="#inter_list"> Data model of intermediate datasets </a> 
+<a href="#inter_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -186,8 +186,8 @@ All <i>DP</i> variables at study entry of all PERSONS in study
 </tbody>
 </table>
 
-*** <i>DP</i> in DRUGS_conceptsets may be: DP_CVD, DP_COVCKD,DP_COVCOPD,DP_COVDIAB <br>
-<a href="#inter_list"> Data model of intermediate datasets </a> 
+*** <i>DP</i> in DRUGS_conceptsets may be: DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB <br>
+<a href="#inter_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -217,7 +217,7 @@ D3_study_population_covariates.RData:
 </table>
 **** <i>COVARIATE</I> in CV, COVCOPD, COVCKD, COVDIAB <br>
 
-<a href="#inter_list"> Data model of intermediate datasets </a> 
+<a href="#inter_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -241,24 +241,25 @@ D4_algorithm_comparison_<i>OUTCOMES</I>_intermediate.RData:
 
 <tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
 <tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
-<tr><td>OUTCOME_TYPE_HOSP_YYYY</td><td>	whether the person had OUTCOME_TYPR recorded during first study year</td><td>	0= no
+<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no
+<br>1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_PC_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no
+<br>1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
 1= yes </td><td>	binary</td><td>	</td></tr >
-<tr><td>OUTCOME_TYPE _PC_YYYY</td><td>	whether the person had outcome_type recorded during first study year</td><td>	0= no
+<tr><td><I>OUTCOME_TYPE</I>_PC_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
 1= yes </td><td>	binary</td><td>	</td></tr >
-<tr><td>OUTCOME_TYPE _HOSP_YYYY-1</td><td>	whether the person had outcome_type recorded during one year of lookback</td><td>	0= no
-1= yes </td><td>	binary</td><td>	</td></tr >
-<tr><td>OUTCOME_TYPE _PC_YYYY-1</td><td>	whether the person had outcome_type recorded during one year of lookback</td><td>	0= no
-1= yes </td><td>	binary</td><td>	</td></tr >
-<tr><td>todrop</td><td>	</td><td>	1= person to drop
+<tr><td>todrop</td><td>	</td><td>	1= person to drop <br>
 0= person to keep</td><td>	binary</td><td>	</td></tr >
-<tr><td>algCOMP</td><td>	1=  for those sucjects who had at least one COMP >0 in the previous year
-0= otherwise</td><td>	0= no
+<tr><td>alg<I>COMP</I></td><td>	1=  for those sucjects who had at least one <I>COMP</I> >0 in the previous year
+0= otherwise</td><td>	0= no<br>
 1= yes </td><td>	binary</td><td>	</td></tr >
 
 </tbody>
 </table> 
+*****<I>COMP</I> may vary in values of Composites (i.e. “5: 1 OR 3”, “6: 1 OR 2”,..)
 
-<a href="#inter_list"> Data model of intermediate datasets </a> 
+<a href="#inter_list"> Back to list </a> 
 <hr />
 
 
