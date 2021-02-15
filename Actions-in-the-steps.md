@@ -1,5 +1,5 @@
 
-# 01 RETRIEVE RECORDS FRM CDM
+# 01 RETRIEVE RECORDS FROM CDM
 
 
 ## step 01_1: create conceptset datasets (T2.1)
