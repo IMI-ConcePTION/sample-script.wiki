@@ -18,7 +18,7 @@
 
  D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv:
 
-For each outcome* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
+For each <i>OUTCOME</i>* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
 
 
 <table>
@@ -27,14 +27,14 @@ For each outcome* this table counts the subjects who are picked by whichever com
 </thead>
 <tbody>
 
-<tr><td>type_meaning</td><td>	type:<br> possible or narrow;<br><br> meaning:<br> whatever is in the meaning_of_events column</td><td></td><td></td><td>binary</td><td></td></tr>
+<tr><td><I>TYPE_MEANING</I></td><td>	<I>TYPE</I>:<br> possible or narrow;<br><br> meaning:<br> whatever is in the meaning_of_events column</td><td></td><td></td><td>binary</td><td></td></tr>
 <tr><td>to_drop</td><td></td><td>1= person to drop<br><br>0= person to keep</td><td>1=for those sucjects who had at least one component >0 in the previous year <br><br>0= otherwise</td><td>binary</td><td>	</td></tr>
 <tr><td>N</td><td></td><td></td><td>Number of subjects</td><td>	integer</td><td></td></tr>
 
 
 </tbody>
 </table>
-*outcome may be equal to: ALI, ANAPHYL
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
 
 <br>
 <br>
@@ -48,7 +48,7 @@ For each outcome* this table counts the subjects who are picked by whichever com
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_AKI_narrowcode_counts2017.csv)-->
 
-For each conceptset**, for each type (among narrow and possible), for each YEAR in the study period, this table counts the occurrence of each code, stratified per meaning
+For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each YEAR in the study period, this table counts the occurrence of each code, stratified per meaning
 <table>
 <thead>
 <tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
@@ -62,7 +62,7 @@ For each conceptset**, for each type (among narrow and possible), for each YEAR 
 
 </tbody>
 </table>
-** conceptset_type may be COVCOPD, COVHIV, COVCKD, CAD_narrow, CAD_possible, HF_narrow, HF_possible, DP_CVD, DP_COVHIV, DP_COVCKD, DP_COVCOPD, DP_COVDIAB
+** <I>CONCEPSETS</I> may be COVCOPD, COVCKD, CAD_narrow, CAD_possible, HF_narrow, HF_possible, DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB
 <br>
 <br>
 <br>
@@ -75,7 +75,6 @@ For each conceptset**, for each type (among narrow and possible), for each YEAR 
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)-->
 
-As in the SAP
 <table>
 <thead>
 <tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
@@ -115,7 +114,7 @@ number: number in according with algB</td><td>	Number of algorithm corresponding
 
 </tbody>
 </table>
-*outcome may be equal to: ALI, AKI, MYOCARD
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
 
 <br>
 <br>
@@ -192,14 +191,14 @@ Occurrences of covariates*** at study entry, in all the population
 </thead>
 <tbody>
 <tr><td>all_covariates_non_CONTR</td><td>	First row: those with the variable = 0 ; second row: those with the variable =1</td><td>	This counts all persons who have at least one of the covariates or proxy = 1</td><td>	integer</td><td>	</td></tr>
-<tr><td>covariate_at_study_entry
+<tr><td><I>COVARIATE</I>_at_study_entry
 </td><td>	First row: those with the variable =0 ; second row: those with the variable =1</td><td>	This counts all persons who have at least a record of a diagnosis of the covariate</td><td>	integer</td><td>	</td></tr>
-<tr><td>DP_covariate_at_study_entry</td><td>	First row: those with the variable =0 ; second row: those with the variable =1</td><td>	This counts all persons who have at least 2 records of the drug proxy for the covariate </td><td>	integer</td><td>	All covariate in the list above </td></tr>
-<tr><td>covariate_either_DX_or_DP</td><td>	First row: those with the variable =0 ; second row: those with the variable =1</td><td>	This counts all persons who have either at least a diagnosis or at least 2 records of the drug proxy for the covariate </td><td>	integer</td><td>	All covariate in the list above</td></tr>
+<tr><td>DP_<I>COVARIATE</I>_at_study_entry</td><td>	First row: those with the variable =0 ; second row: those with the variable =1</td><td>	This counts all persons who have at least 2 records of the drug proxy for the covariate </td><td>	integer</td><td>	All covariate in the list above </td></tr>
+<tr><td><I>COVARIATE</I>_either_DX_or_DP</td><td>	First row: those with the variable =0 ; second row: those with the variable =1</td><td>	This counts all persons who have either at least a diagnosis or at least 2 records of the drug proxy for the covariate </td><td>	integer</td><td>	All covariate in the list above</td></tr>
 
 </tbody>
 </table>
-*** covariate may be CV, COVCOPD, COVHIV, COVCKD, COVDIAB
+*** <I>COVARIATE</I> may be CV, COVCOPD, COVCKD, COVDIAB
 
 <br>
 <br>
@@ -225,12 +224,12 @@ Occurrences of covariates*** at study entry, in all the population
 <tr><td>year        </td><td>             	2017, …, 2020</td><td>	Year in the study</td><td>	data</td><td>	</td></tr>
 <tr><td>Ageband</td><td>	12-19, 20-29, 30-39, 40-49, 50-55</td><td>	ageband</td><td>	</td><td>	</td></tr>
 <tr><td>Persontime</td><td>	</td><td>	Person time in the study, in days</td><td>	integer</td><td>	</td></tr>
-<tr><td>Persontime_outcome_type</td><td>	type: broad or narrow; outcome: any outcome</td><td>	Person time of the outcome OUTCOME_type, in days</td><td>	integer</td><td>	</td></tr>
-<tr><td>OUTCOME_type_b</td><td>	type: broad or narrow; outcome: any outcome</td><td>	Incident cases of the outcome OUTCOME_type</td><td>	integer</td><td>	</td></tr>
+<tr><td>Persontime_<I>OUTCOME_TYPE<I></td><td>	<I>TYPE</I>: broad or narrow; <I>OUTCOME</I>: any outcome</td><td>	Person time of the outcome <I>OUTCOME_TYPE<I>, in days</td><td>	integer</td><td>	</td></tr>
+<tr><td><I>OUTCOME_TYPE<I>_b</td><td>	<I>TYPE</I>: broad or narrow; <I>OUTCOME</I>: any outcome</td><td>	Incident cases of the outcome <I>OUTCOME_TYPE<I></td><td>	integer</td><td>	</td></tr>
 
 </tbody>
 </table>
-*outcome may be equal to: ALI, AKI, MYOCARD
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
 
 
 <br>
@@ -261,6 +260,9 @@ Every row refers to an exclusion criterion
 1= to be excluded</td><td>	The female had age less than 12 or higher than 55</td><td>	integer</td><td>	</td></tr>
 <tr><td>E_insufficient_run_in</td><td>	0 = to be included<br>
 1= to be excluded</td><td>	The female had insufficient look back period (5 years) </td><td>	integer</td><td>	</td></tr>
+
+<tr><td>F</td><td>	0 = to be included<br> 1= to be excluded	</td><td>	The female died before entering the study</td><td>	integer</td><td>	</td></tr>
+
 <tr><td>N</td><td>	</td><td>	Number of people with the corresponding combination of the previous variables</td><td>	integer</td><td>	</td></tr>
 
 </tbody>
