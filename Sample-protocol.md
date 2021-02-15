@@ -25,4 +25,4 @@ First occurrence of acute liver injury and anaphylaxis during follow up were mea
 
 ## Statistical analysis
 
-Women were excluded from the calculation of the incidence rate of an outcome if they had a record of a corresponding diagnosis during 5 years of lookback. On their first occurrence during follow up, they exited the corresponding cohort. Incidence rate was computed as number of cases divided by person time, and was stratified by month and by age band (12-19, 20-29, 30-39, 40-49, 50+). 
+Women were excluded from the calculation of the incidence rate of an outcome if they had a record of a corresponding diagnosis during 5 years of lookback. On their first occurrence during follow up, they exited the corresponding cohort. Incidence rate was computed as number of cases divided by person time, and was stratified by month and by age band (12-19, 20-29, 30-39, 40-49, 50-55). 
