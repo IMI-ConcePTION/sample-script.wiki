@@ -25,6 +25,7 @@ In this step the function CreateSpells is used. It takes as input a dataset with
  **output**: for each concept set XXX, for each year YYYY in 2017-2020, a dataset named D4_XXXcode_countsYYYY 
 
 In this step a dataset for each pair concept set-year, containing code counts is created
+# 03 CREATE EXCLUSION CRITERIA
 
 ## step 03: create exclusion criteria (T2)
 
