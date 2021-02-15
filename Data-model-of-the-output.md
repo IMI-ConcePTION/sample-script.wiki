@@ -36,7 +36,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 </table>
 *<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
 
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 <br>
 <br>
 <br>
@@ -64,7 +64,7 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
 </tbody>
 </table>
 ** <I>CONCEPSETS</I> may be COVCOPD, COVCKD, CAD_narrow, CAD_possible, HF_narrow, HF_possible, DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB <br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 <br>
 <br>
@@ -118,7 +118,7 @@ number: number in according with algB</td><td>	Number of algorithm corresponding
 </tbody>
 </table>
 *<I>OUTCOME</I> may be equal to: ALI, ANAPHYL<br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 
 <br>
@@ -151,7 +151,7 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
 
 </tbody>
 </table><br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 
 <br>
@@ -178,7 +178,7 @@ Occurrences of agebands at study entry, for all the population
 
 </tbody>
 </table><br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 
 <br>
@@ -208,7 +208,7 @@ Occurrences of covariates*** at study entry, in all the population
 </tbody>
 </table>
 *** <I>COVARIATE</I> may be CV, COVCOPD, COVCKD, COVDIAB<br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 
 <br>
@@ -241,7 +241,7 @@ Occurrences of covariates*** at study entry, in all the population
 </tbody>
 </table>
 *<I>OUTCOME</I> may be equal to: ALI, ANAPHYL<br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 
 
@@ -280,7 +280,7 @@ Every row refers to an exclusion criterion
 
 </tbody>
 </table><br>
-<a href="#output_list"> Data model of the output </a>
+<a href="#output_list"> Back to list </a>
 
 
 <br>
