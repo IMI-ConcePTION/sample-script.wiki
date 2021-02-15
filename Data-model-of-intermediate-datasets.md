@@ -98,7 +98,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 </tbody>
 </table>
 
-*<I>OUTCOME</I> may be equal to: ALI, AKI, MYOCARD <br>
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL <br>
 ** <I>TYPE</I> may be equal to: narrow or broad
 
 <a href="#inter_list"> Back to list </a> 
