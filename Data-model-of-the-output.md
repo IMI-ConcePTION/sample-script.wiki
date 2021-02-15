@@ -18,6 +18,8 @@
 
  D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv:
 
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv) <br>
+
 For each <i>OUTCOME</i>* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
 
 
@@ -193,7 +195,7 @@ Occurrences of agebands at study entry, for all the population
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)-->
 
-Occurrences of covariates*** at study entry, in all the population
+Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 <table>
 <thead>
 <tr><th>Variable name </th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
@@ -274,7 +276,7 @@ Every row refers to an exclusion criterion
 <tr><td>E_insufficient_run_in</td><td>	0 = to be included<br>
 1= to be excluded</td><td>	The female had insufficient look back period (5 years) </td><td>	integer</td><td>	</td></tr>
 
-<tr><td>F</td><td>	0 = to be included<br> 1= to be excluded	</td><td>	The female died before entering the study</td><td>	integer</td><td>	</td></tr>
+<tr><td>F_death_before_study_entry</td><td>	0 = to be included<br> 1= to be excluded	</td><td>	The female died before entering the study</td><td>	integer</td><td>	</td></tr>
 
 <tr><td>N</td><td>	</td><td>	Number of people with the corresponding combination of the previous variables</td><td>	integer</td><td>	</td></tr>
 
