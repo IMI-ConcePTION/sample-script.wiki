@@ -1,6 +1,6 @@
 # Requirements
 
-The minimum required version of the program R is the 4.0.0
+To run the script st least the version 4.0.0 of the program R is required
 
 # Action
 
