@@ -46,14 +46,14 @@ In this step the selection criteria are applied to select the study population.
 
 # 05 CREATE STUDY VARIABLES
 
-## step 05_1 T2.2 components
+## step 05_1: components (T2.2)
   **input**: concept set datasets of outcomes (narrow and broad), D4_study_population
 
  **output**: for each outcome OUTCOME, D3_components_ OUTCOME and D3_events_ OUTCOME
 
 In this step components for narrow and broad concept sets, for HOSP and PC meanings, are created
 
-## step 05_2 T2.2 covariates
+## step 05_2: covariates (T2.2)
 
   **input**: D4_study_population, concept set datasets of covariates (plus the six concept sets of the three outcomes CAD, MYOCARD and HF which form the covariate CV): "CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE"
 
@@ -61,7 +61,7 @@ In this step components for narrow and broad concept sets, for HOSP and PC meani
 
 In this step information on covariates are added through merge to the study population
 
-## step 05_3 T2.3 baseline characteristics
+## step 05_3: baseline characteristics (T2.3)
 
   **input**: D4_study_population, D3_study_population_covariates
 
@@ -69,7 +69,7 @@ In this step information on covariates are added through merge to the study popu
 
 In this step age and age band are computed and added to the D3_study_population_covariates dataset
 
-## step 05_4 T2.2 components beyond HOSP and PC
+## step 05_4: components beyond HOSP and PC (T2.2)
 
   **input**: D4_study_population, D3_events_ OUTCOME for each outcome, named OUTCOME
 
@@ -77,7 +77,7 @@ In this step age and age band are computed and added to the D3_study_population_
 
 In this step outcomes are splitted in components, beyond those included in HOSP and PC that are involved in D3_components_ OUTCOME ????
 
-## step 05_5 T2.2 Drug Prescribed at baseline
+## step 05_5: drugs prescribed at baseline (T2.2)
 
   **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE",”IMMUNOSUPPRESSANTS”)
 
@@ -85,7 +85,7 @@ In this step outcomes are splitted in components, beyond those included in HOSP 
 
 In this step for each subject in the study population a covariate for each drug proxy in DRUGS_conceptssets is created if there are at least 2 records during 365 days of lookback.
 
-## step 05_6 T2.3 ALL covariates at baseline
+## step 05_6: ALL covariates at baseline (T2.3)
 
   **input**:D3_study_population_covariates , D3_study_population_DP
 
@@ -96,7 +96,7 @@ In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_p
 
 # 06 CREATE D4s
 
-## step 06_1 T3 aggregate baseline characteristics
+## step 06_1: aggregate baseline characteristics (T3)
 
  **input**: D4_study_population_cov, D3_study_population_cov_ALL
 
@@ -105,7 +105,7 @@ In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_p
 In this step 4 descriptive tables are produced, describing age ageband,year and covariates distribution.
 
 
-## step 06_2 T3 apply component strategy
+## step 06_2: apply component strategy (T3)
 
   **input**: for each outcome D3_components_ OUTCOME
 
@@ -114,7 +114,7 @@ In this step 4 descriptive tables are produced, describing age ageband,year and 
 
 In this step are created component datasets and figures for each outcome
 
-## step 06_3 T3 create person time
+## step 06_3: create person time (T3)
 
   **input**: D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes OUTCOME; conceptsets for CONTROL_events
 
