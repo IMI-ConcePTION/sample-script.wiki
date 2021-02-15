@@ -22,7 +22,7 @@
 
 
 
-D3_components_<i>OUTCOME</i>.RData:
+#### D3_components_<i>OUTCOME</i>.RData
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
 <table>
@@ -62,7 +62,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 
 
-D3_events_<i>OUTCOME</i>.RData:
+#### D3_events_<i>OUTCOME</i>.RData
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
 
@@ -114,7 +114,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 
 
-D3_selection_criteria.RData:
+#### D3_selection_criteria.RData
 
 Unit of observation: all PERSONS
 
@@ -168,7 +168,7 @@ Unit of observation: all PERSONS
 
 
 
-D3_study_population_DP.RData:
+#### D3_study_population_DP.RData
 
 All <i>DP</i> variables at study entry of all PERSONS in study 
 <table>
@@ -200,7 +200,7 @@ All <i>DP</i> variables at study entry of all PERSONS in study
 
 
 
-D3_study_population_covariates.RData:
+#### D3_study_population_covariates.RData
 
 
 <table>
@@ -230,7 +230,7 @@ D3_study_population_covariates.RData:
 
 
 
-D4_algorithm_comparison_<i>OUTCOMES</I>_intermediate.RData:
+#### D4_algorithm_comparison_<i>OUTCOMES</I>_intermediate.RData
 
 
 <table>
