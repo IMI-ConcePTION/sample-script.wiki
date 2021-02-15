@@ -27,7 +27,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 </thead>
 <tbody>
 
-<tr><td><I>TYPE_MEANING</I></td><td>	<I>TYPE</I>:<br> possible or narrow;<br><br> meaning:<br> whatever is in the meaning_of_events column</td><td></td><td></td><td>binary</td><td></td></tr>
+<tr><td><I>TYPE_MEANING</I></td><td>	<I>TYPE</I>:<br> possible or narrow;<br><br> <I>MEANING</I>:<br> whatever is in the meaning_of_events column</td><td></td><td></td><td>binary</td><td></td></tr>
 <tr><td>to_drop</td><td></td><td>1= person to drop<br><br>0= person to keep</td><td>1=for those sucjects who had at least one component >0 in the previous year <br><br>0= otherwise</td><td>binary</td><td>	</td></tr>
 <tr><td>N</td><td></td><td></td><td>Number of subjects</td><td>	integer</td><td></td></tr>
 
