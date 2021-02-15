@@ -13,7 +13,7 @@
 
 
 
-<a name="t1"></a><hr />
+<a name="t2"></a><hr />
 <br>
 <br>
 <br> 
@@ -22,7 +22,7 @@
 
 
 
-D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.RData:<br>
+D3_components_<i>OUTCOME</i>.RData:
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
 <table>
@@ -45,24 +45,9 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 </tbody>
 </table>
-* <I>OUTCOME</I> may be equal to: ALI, ANAPHYL
+* <I>OUTCOME</I> may be equal to: ALI, ANAPHYL <br>
 ** <I>TYPE</I> may be equal to: narrow or broad
 
-
-<a href="#inter_list"> Data model of intermediate datasets </a> 
-<br>
-<br>
-<br>
-<a name="t2"></a><hr />
-<br>
-<br>
-<br>
-
-
-
-
-
-D3_components_<i>OUTCOME</i>.RData:
 
 <a href="#inter_list"> Data model of intermediate datasets </a> 
 <br>
@@ -79,6 +64,43 @@ D3_components_<i>OUTCOME</i>.RData:
 
 D3_events_<i>OUTCOME</i>.RData:
 
+For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
+
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>date</td><td>	</td><td>	yyyymmdd</td><td>  	date</td><td>	</td></tr >
+<tr><td>end_date_record</td><td>	</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
+<tr><td>codvar</td><td>	All the codes in the concept set</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>event_record_vocabulary</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>text_linked_to_event_code</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>event_free_text</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>present_on_admission</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>meaning_of_event</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>origin_of_event</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>visit_occurrence_id </td><td> 	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>Col</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>Table_cdm</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no
+<br>1= yes </td><td>	binary</td><td>	</td></tr >
+<br><tr><td><I>OUTCOME_TYPE</I>_PC_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_PC_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+
+</tbody>
+</table>
+
+*<I>OUTCOME</I> may be equal to: ALI, AKI, MYOCARD <br>
+** <I>TYPE</I> may be equal to: narrow or broad
+
 <a href="#inter_list"> Data model of intermediate datasets </a> 
 <br>
 <br>
@@ -93,6 +115,45 @@ D3_events_<i>OUTCOME</i>.RData:
 
 
 D3_selection_criteria.RData:
+
+Unit of observation: all PERSONS
+
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
+<tr><td>sex</td><td>	sex at instance creation</td><td>	from cdm</td><td>	</td><td>	</td></tr >
+<tr><td>date_of_birth</td><td>	date of birth</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
+<tr><td>date_of_death</td><td>	date of death</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
+<tr><td>study_exit_date</td><td>	date at which subject exits the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
+<tr><td>age_at_study_entry</td><td>	age at study_entry_date</td><td>	</td><td>	integer</td><td>	</td></tr >
+<tr><td>sex_or_birth_date_missing</td><td>	sex or birth date mssing</td><td>	0 = to be included<br>
+1= to be excluded</td><td>	integer</td><td>	</td></tr >
+<tr><td>birth_date_absurd       </td><td>              
+	quality check: birth date absurd</td><td>	0=no<br>
+1=yes</td><td>	Binary</td><td>	</td></tr >
+<tr><td>not_female</td><td>	person is not female</td><td>	0=no<br>
+1=yes</td><td>	binary</td><td>	</td></tr >
+<tr><td>not_in_fertile_age_at_study_entry_date</td><td>	person who had age less than 12 or higher than 55</td><td>	0=no<br>
+1=yes</td><td>	binary</td><td>	</td></tr >
+<tr><td>insufficient_run_in         </td><td>          
+	person had insufficient look back period</td><td>	0=no<br>
+1=yes</td><td>	binary</td><td>	</td></tr >
+<tr><td>observed_time_no_overlap </td><td>            
+	the observed time of the person did not overlap the study period</td><td>	0=no<br>
+1=yes</td><td>	binary</td><td>	</td></tr >
+<tr><td>no_op_start_date          </td><td>        	quality check: no observation period start date recorded</td><td>	0=no<br>
+1=yes</td><td>	binary</td><td>	</td></tr >
+<tr><td>death_before_study_entry </td><td>           	person died before study entry</td><td>	0=no<br>
+1=yes</td><td>	binary</td><td>	</td></tr >
+
+
+</tbody>
+</table>
 
 <a href="#inter_list"> Data model of intermediate datasets </a> 
 <br>
@@ -109,6 +170,23 @@ D3_selection_criteria.RData:
 
 D3_study_population_DP.RData:
 
+All <i>DP</i> variables at study entry of all PERSONS in study 
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
+<tr><td><i>DP</i>_at_study_entry</td><td>	whether the person had xxx recorded during one year of lookback</td><td>	0=no<br>
+1=yes </td><td>	binary</td><td>	</td></tr >
+
+
+</tbody>
+</table>
+
+*** <i>DP</i> in DRUGS_conceptsets may be: DP_CVD, DP_COVCKD,DP_COVCOPD,DP_COVDIAB <br>
 <a href="#inter_list"> Data model of intermediate datasets </a> 
 <br>
 <br>
@@ -123,6 +201,21 @@ D3_study_population_DP.RData:
 
 
 D3_study_population_covariates.RData:
+
+
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
+<tr><td><I>COVARIATE</I>_at_study_entry</td><td>	whether the person had <I>COVARIATE</I> recorded during one year of lookback</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+</tbody>
+</table>
+**** <i>COVARIATE</I> in CV, COVCOPD, COVCKD, COVDIAB <br>
 
 <a href="#inter_list"> Data model of intermediate datasets </a> 
 <br>
@@ -139,5 +232,35 @@ D3_study_population_covariates.RData:
 
 D4_algorithm_comparison_<i>OUTCOMES</I>_intermediate.RData:
 
+
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
+<tr><td>OUTCOME_TYPE_HOSP_YYYY</td><td>	whether the person had OUTCOME_TYPR recorded during first study year</td><td>	0= no
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td>OUTCOME_TYPE _PC_YYYY</td><td>	whether the person had outcome_type recorded during first study year</td><td>	0= no
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td>OUTCOME_TYPE _HOSP_YYYY-1</td><td>	whether the person had outcome_type recorded during one year of lookback</td><td>	0= no
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td>OUTCOME_TYPE _PC_YYYY-1</td><td>	whether the person had outcome_type recorded during one year of lookback</td><td>	0= no
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td>todrop</td><td>	</td><td>	1= person to drop
+0= person to keep</td><td>	binary</td><td>	</td></tr >
+<tr><td>algCOMP</td><td>	1=  for those sucjects who had at least one COMP >0 in the previous year
+0= otherwise</td><td>	0= no
+1= yes </td><td>	binary</td><td>	</td></tr >
+
+</tbody>
+</table> 
+
 <a href="#inter_list"> Data model of intermediate datasets </a> 
 <hr />
+
+
+
+
