@@ -3,7 +3,7 @@
 
 <ul>
 <li><a href="#t1">D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv</a></li>
-<li><a href="#t2">D4_<i>OUTCOME</i>_<i>TYPECODE</i>_counts<i>YEAR</i>.csv</a></li>
+<li><a href="#t2">D4_<i>OUTCOME</i>_<i>TYPE</i>code_counts<i>YEAR</i>.csv</a></li>
 <li><a href="#t3">D4_algorithm_comparison_<i>OUTCOME</i>.csv</a></li>
 <li><a href="#t4">D4_descriptive_dataset_age.csv</a></li>
 <li><a href="#t5">D4_descriptive_dataset_ageband.csv</a></li>
