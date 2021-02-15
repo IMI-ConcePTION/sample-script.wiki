@@ -3,8 +3,8 @@
 The main parameters of the scrips are
 
 * The list of outcomes
->* acute liver injury: ALI
->* anaphylaxis: ANAPHYL
++ acute liver injury: ALI
++ anaphylaxis: ANAPHYL
 
 * The list of chronic conditions that will be considered as covariates
 > 
