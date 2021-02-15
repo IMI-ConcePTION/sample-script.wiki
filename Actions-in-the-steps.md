@@ -100,7 +100,7 @@ In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_p
 
   **input**: D4_study_population_cov, D3_study_population_cov_ALL
 
- **output**: D4_descriptive_dataset_covariate, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80), D4_descriptive_dataset_entry_year,D4_descriptive_dataset_covariate_ALL 
+ **output**: D4_descriptive_dataset_covariates, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80), D4_descriptive_dataset_entry_year
 
 In this step 4 descriptive tables are produced, describing age ageband,year and covariates distribution.
 
