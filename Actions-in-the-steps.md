@@ -1,4 +1,4 @@
-# step 01_1 T2.1 create conceptset datasets
+# step 01_1: create conceptset datasets (T2.1)
  **input**: tables EVENTS, MEDICINES, SURVEY_OBSERVATIONS, MEDICAL_OBSERVATIONS
 
  **output**: concept set datasets, one per concept set, named after the concept set itself
