@@ -1,4 +1,4 @@
-# step_01_1 T2.1 create conceptset datasets
+# step 01_1 T2.1 create conceptset datasets
  **input**: tables EVENTS, MEDICINES, SURVEY_OBSERVATIONS, MEDICAL_OBSERVATIONS
 
  **output**: concept set datasets, one per concept set, named after the concept set itself
@@ -13,7 +13,7 @@ Each dataset contains the records of the input tables that match the correspondi
 
 In this step the function CreateSpells is used. It takes as input a dataset with multiple time windows per unit of observation (OBSERVATION_PERIODS). The purpose of the function is creating a dataset where the time windows of the each person are disjoint
 
-# step_02 T2.2 count codes
+# step 02 T2.2 count codes
  **input**: concept set datasets
 
  **output**: for each concept set XXX, for each year YYYY in 2017-2020, a dataset named D4_XXXcode_countsYYYY 
