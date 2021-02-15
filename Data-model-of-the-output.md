@@ -34,7 +34,7 @@ For each outcome* this table counts the subjects who are picked by whichever com
 
 </tbody>
 </table>
-*outcome may be equal to: ALI, AKI, MYOCARD
+*outcome may be equal to: ALI, ANAPHYL
 
 <br>
 <br>
@@ -44,7 +44,7 @@ For each outcome* this table counts the subjects who are picked by whichever com
 <br>
 <br>
 
- D4_<i>OUTCOME</i>_<i>TYPECODE</i>_counts<i>YEAR</i>.csv:
+ D4_<i>OUTCOME</i>_<i>TYPE</i>code_counts<i>YEAR</i>.csv:
 
 <!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_AKI_narrowcode_counts2017.csv)-->
 
