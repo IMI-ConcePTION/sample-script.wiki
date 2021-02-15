@@ -1,4 +1,4 @@
-## Data model of the output
+## <a name="output_list"></a> Data model of the output
 <br>
 
 <ul>
@@ -36,6 +36,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 </table>
 *<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
 
+<a href="#output_list"> Data model of the output </a>
 <br>
 <br>
 <br>
@@ -56,13 +57,15 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
 <tbody>
 
 <tr><td>codvar</td><td>	</td><td>	</td><td>	All the codes in the concept set</td><td>	string</td><td>	</td></tr>
-<tr><td>meaning_of_object_of_datadomain</td><td>	object_of_datadomain may be ‘events’ or ‘drug_record’</td><td>	whatever is in the meaning_of_events column, if the data domain of the concept set is  Diagnosis, or in meaning_of_ , if the data domain of the concept set is Medicines</td><td> 	Stratification</td><td>	string</td><td>	</td></tr>
+<tr><td>meaning_of_<I>OBJECT_OF_DATADOMAIN</I></td><td>	<I>OBJECT_OF_DATADOMAIN</I> may be ‘events’ or ‘drug_record’</td><td>	whatever is in the meaning_of_events column, if the data domain of the concept set is  Diagnosis, or in meaning_of_ , if the data domain of the concept set is Medicines</td><td> 	Stratification</td><td>	string</td><td>	</td></tr>
 <tr><td>count_n</td><td>	</td><td>	</td><td>	Number of occurrences of the combination code/meaning</td><td>	integer</td><td>	</td></tr>
 
 
 </tbody>
 </table>
-** <I>CONCEPSETS</I> may be COVCOPD, COVCKD, CAD_narrow, CAD_possible, HF_narrow, HF_possible, DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB
+** <I>CONCEPSETS</I> may be COVCOPD, COVCKD, CAD_narrow, CAD_possible, HF_narrow, HF_possible, DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB <br>
+<a href="#output_list"> Data model of the output </a>
+
 <br>
 <br>
 <br>
@@ -114,7 +117,9 @@ number: number in according with algB</td><td>	Number of algorithm corresponding
 
 </tbody>
 </table>
-*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL<br>
+<a href="#output_list"> Data model of the output </a>
+
 
 <br>
 <br>
@@ -145,7 +150,9 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
 
 
 </tbody>
-</table>
+</table><br>
+<a href="#output_list"> Data model of the output </a>
+
 
 <br>
 <br>
@@ -170,7 +177,9 @@ Occurrences of agebands at study entry, for all the population
 <tr><td>frequency</td><td>	</td><td>	Value of frequency in specific ageband</td><td>	numeric</td><td>	</td></tr>
 
 </tbody>
-</table>
+</table><br>
+<a href="#output_list"> Data model of the output </a>
+
 
 <br>
 <br>
@@ -198,7 +207,9 @@ Occurrences of covariates*** at study entry, in all the population
 
 </tbody>
 </table>
-*** <I>COVARIATE</I> may be CV, COVCOPD, COVCKD, COVDIAB
+*** <I>COVARIATE</I> may be CV, COVCOPD, COVCKD, COVDIAB<br>
+<a href="#output_list"> Data model of the output </a>
+
 
 <br>
 <br>
@@ -224,12 +235,14 @@ Occurrences of covariates*** at study entry, in all the population
 <tr><td>year        </td><td>             	2017, …, 2020</td><td>	Year in the study</td><td>	data</td><td>	</td></tr>
 <tr><td>Ageband</td><td>	12-19, 20-29, 30-39, 40-49, 50-55</td><td>	ageband</td><td>	</td><td>	</td></tr>
 <tr><td>Persontime</td><td>	</td><td>	Person time in the study, in days</td><td>	integer</td><td>	</td></tr>
-<tr><td>Persontime_<I>OUTCOME_TYPE<I></td><td>	<I>TYPE</I>: broad or narrow; <I>OUTCOME</I>: any outcome</td><td>	Person time of the outcome <I>OUTCOME_TYPE<I>, in days</td><td>	integer</td><td>	</td></tr>
+<tr><td>Persontime_<I>OUTCOME_TYPE<I></td><td>	<I>TYPE</I>: broad or narrow; <I>OUTCOME</I>: any outcome</td><td>	Person time of the outcome <I>OUTCOME_TYPE</I>, in days</td><td>	integer</td><td>	</td></tr>
 <tr><td><I>OUTCOME_TYPE<I>_b</td><td>	<I>TYPE</I>: broad or narrow; <I>OUTCOME</I>: any outcome</td><td>	Incident cases of the outcome <I>OUTCOME_TYPE<I></td><td>	integer</td><td>	</td></tr>
 
 </tbody>
 </table>
-*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL<br>
+<a href="#output_list"> Data model of the output </a>
+
 
 
 <br>
@@ -266,7 +279,9 @@ Every row refers to an exclusion criterion
 <tr><td>N</td><td>	</td><td>	Number of people with the corresponding combination of the previous variables</td><td>	integer</td><td>	</td></tr>
 
 </tbody>
-</table>
+</table><br>
+<a href="#output_list"> Data model of the output </a>
+
 
 <br>
 <br>
