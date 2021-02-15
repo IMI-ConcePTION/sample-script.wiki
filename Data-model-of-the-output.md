@@ -47,7 +47,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 
  D4_<i>OUTCOME</i>_<i>TYPE</i>code_counts<i>YEAR</i>.csv:
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_AKI_narrowcode_counts2017.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ALI_narrowcode_counts2018.csv)
 
 For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each YEAR in the study period, this table counts the occurrence of each code, stratified per meaning
 <table>
