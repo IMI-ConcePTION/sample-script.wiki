@@ -50,7 +50,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 <br>
 <br>
 
-  #### D4_<i>OUTCOME</i>_<i>TYPE</i>code_counts<i>YEAR</i>.csv
+  #### D4_<i>CONCEPTSET</i>code_counts<i>YEAR</i>.csv
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ALI_narrowcode_counts2018.csv)
 
