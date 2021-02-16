@@ -22,4 +22,5 @@
 
 4. Open the to_run script, select all the content and press the run command on the upper right part of the screen.
 
-5.  
+5. In the console (bottom left) the script progress is shown. At the end it will appear "End of the script". 
+
