@@ -202,6 +202,9 @@ All <i>DP</i> variables at study entry of all PERSONS in study
 
 #### D3_study_population_covariates.RData
 
+Unit of observation: persons in the study population
+Observations: once
+Study variables: study entry date, covariates at baseline
 
 <table>
 <thead>
