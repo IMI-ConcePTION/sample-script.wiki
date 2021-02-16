@@ -28,7 +28,7 @@ The concept sets relevant to create the study variables, including codes in ICD9
 ## Quality control
 
 ### Count codes
-Each dataset created from a concept set was described every year in terms of distribution of codes, stratified per _meaning _of the event where the code was recorded.
+Each dataset created from a concept set was described in terms of distribution of codes, stratified per _meaning _of the event where the code was recorded.
 
 ### Component strategy
 
