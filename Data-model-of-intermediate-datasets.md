@@ -1,4 +1,4 @@
-## <a name="inter_list"></a> Data model of the output
+## <a name="inter_list"></a> Data model of intermediate datasets
 <br>
 
 <ul>
