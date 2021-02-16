@@ -50,9 +50,9 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 ## step 05_1: components (T2.2)
   **input**: concept set datasets of outcomes (narrow and broad), D4_study_population
 
- **output**: for each outcome OUTCOME, D3_components_ OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)) and D3_events_ OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData))
+ **output**: for each outcome <i>OUTCOME</i>,  D3_events_<i>OUTCOME</i>_<i>TYPE</i> ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t3)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData)) and D3_components_<i>OUTCOME</i> ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t2)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)) 
 
-In this step components for narrow and broad concept sets, for HOSP and PC meanings, are created
+In this step the function MergeFilterAndCollapse is used. All outcomes occurred to the persons in the study population during the study period or during lookback are listed. Moreover, components for narrow and broad concept sets, for HOSP and PC meanings, are created
 
 ## step 05_2: covariates (T2.2)
 
@@ -74,15 +74,15 @@ In this step age and age band are computed and added to the D3_study_population_
 
   **input**: D4_study_population, D3_events_ OUTCOME for each outcome, named OUTCOME
 
- **output**:D3_beyond_HOSP_PC_components_ OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv))
+ **output**: D3_beyond_HOSP_PC_components_ OUTCOME ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t2)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv))
 
-In this step outcomes are splitted in components, beyond those included in HOSP and PC that are involved in D3_components_ OUTCOME ????
+In this step outcomes are split in components, beyond those included in HOSP and PC that are involved in D3_components_ OUTCOME
 
 ## step 05_5: drugs prescribed at baseline (T2.2)
 
-  **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE",”IMMUNOSUPPRESSANTS”)
+  **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV", "COVCOPD", "COVCKD", "COVDIAB")
 
- **output**: D3_study_population_DP. ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData))
+ **output**: D3_study_population_DP ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData))
 
 In this step for each subject in the study population a covariate for each drug proxy in DRUGS_conceptssets is created if there are at least 2 records during 365 days of lookback.
 
@@ -92,7 +92,7 @@ In this step for each subject in the study population a covariate for each drug 
 
  **output**: D3_study_population_cov_ALL ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D3_study_population_cov_ALL.RData))
 
-In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_population_DP, are merged and for all covariates (drugs or diagnosis) a binary variable cov,"_either_DX_or_DP" is created ?
+In this step the three input files are merged and for all covariates a binary variable cov is created, indicating that the person has the chronic condition either because there is a record of diagnosis or because there are two records of drug use.
 
 
 # 06 CREATE D4s
@@ -112,13 +112,13 @@ In this step 4 descriptive tables are produced, describing age ageband,year and 
 
  **output**: D4_algorithm_comparison_OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_algorithm_comparison_ANAPHYL.RData))
 
-In this step the component datasets and figures for each outcome are created
+In this step the function ApplyComponentStrategy is used. Component datasets and figures are created for each outcome
 
 ## step 06_3: create person time (T3)
 
   **input**: D4_study_population, D3_events_OUTCOME_TYPE
 
- **output**: D4_persontime_ALL_OUTCOMES_year ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv))
+ **output**: D4_persontime_ALL_OUTCOMES_year ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output#t7)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv))
 
 In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
 
