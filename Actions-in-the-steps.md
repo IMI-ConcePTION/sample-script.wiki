@@ -112,8 +112,7 @@ In this step 4 descriptive tables are produced, describing age ageband,year and 
 
  **output**: D4_algorithm_comparison_OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_algorithm_comparison_ANAPHYL.RData))
 
-
-In this step are created component datasets and figures for each outcome
+In this step the component datasets and figures for each outcome are created
 
 ## step 06_3: create person time (T3)
 
@@ -121,5 +120,5 @@ In this step are created component datasets and figures for each outcome
 
  **output**: D4_persontime_ALL_OUTCOMES_year ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv))
 
-In this step a dataset containing persontime computations for all outcomes is produced.
+In this step the function [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime) is used. The output contains persontime and counts of all outcomes, measured both as narrow and as broad.
 
