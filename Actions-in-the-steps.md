@@ -88,11 +88,11 @@ In this step for each subject in the study population a covariate for each drug 
 
 ## step 05_6: ALL covariates at baseline (T2.3)
 
-  **input**:D3_study_population_covariates , D3_study_population_DP
+  **input**: D3_study_population_covariates, D3_study_population_DP
 
- **output**: D3_study_population_cov_ALL ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D3_study_population_cov_ALL.RData))
+ **output**: D3_study_population_cov_ALL ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t6)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D3_study_population_cov_ALL.RData))
 
-In this step the three input files are merged and for all covariates a binary variable cov is created, indicating that the person has the chronic condition either because there is a record of diagnosis or because there are two records of drug use.
+In this step the three input files are merged and for all covariates a binary variable is created, indicating whether the person has the chronic condition either because there is a record of diagnosis or because there are two records of drug use.
 
 
 # 06 CREATE D4s
