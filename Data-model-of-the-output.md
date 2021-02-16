@@ -4,14 +4,15 @@
 <ul>
 <li>count codes for all concept sets: <a href="#t2">D4_<I>CONCEPTSET</i>code_counts<i>YEAR</i>.csv</a></li>
 <li>flowchart: <a href="#t8">FlowChart.csv</a></li>
-<li>detailed comparison between some algorithms for outcomes: <a href="#t3">D4_algorithm_comparison_<i>OUTCOME</i>.csv</a></li>
-<li>comparison among all meanings and concept sets of all outcomes: <a href="#t1">D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv</a></li>
+<li>study population: <a href="#t9">D4_study_population</a> (not shared)</li>
 <li>descriptive of the population
 <ul>
     <li><a href="#t4">D4_descriptive_dataset_age.csv</a></li>
     <li><a href="#t5">D4_descriptive_dataset_ageband.csv</a></li>
     <li><a href="#t6">D4_descriptive_dataset_covariate.csv</a></li>
 </ul>
+<li>detailed comparison between some algorithms for outcomes: <a href="#t3">D4_algorithm_comparison_<i>OUTCOME</i>.csv</a></li>
+<li>comparison among all meanings and concept sets of all outcomes: <a href="#t1">D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv</a></li>
 <li>person time and occurrence of outcomes: <a href="#t7">D4_persontime_ALL_OUTCOMES_year.csv</a></li>
 </ul>
 <a name="t1"></a><hr />
