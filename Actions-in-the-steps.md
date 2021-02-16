@@ -31,7 +31,7 @@ In this step a dataset for each pair concept set-year, containing code counts is
 
   **input**: PERSONS, D3_output_spells_category, D3_output_spells_overlap
 
- **output**: D3_selection_criteria
+ **output**: D3_selection_criteria ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_selection_criteria.RData))
 
 In this step the selection criteria to selected the study population are created.
 
@@ -40,7 +40,7 @@ In this step the selection criteria to selected the study population are created
 ## step 04: apply exclusion criteria (T3)
   **input**: D3_selection_criteria
 
- **output**: flowchart,  D4_study_population
+ **output**: flowchart ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)),  D4_study_population ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_study_population.RData))
 
 In this step the selection criteria are applied to select the study population.
 
@@ -49,15 +49,15 @@ In this step the selection criteria are applied to select the study population.
 ## step 05_1: components (T2.2)
   **input**: concept set datasets of outcomes (narrow and broad), D4_study_population
 
- **output**: for each outcome OUTCOME, D3_components_ OUTCOME and D3_events_ OUTCOME
+ **output**: for each outcome OUTCOME, D3_components_ OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)) and D3_events_ OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData))
 
 In this step components for narrow and broad concept sets, for HOSP and PC meanings, are created
 
 ## step 05_2: covariates (T2.2)
 
-  **input**: D4_study_population, concept set datasets of covariates (plus the six concept sets of the three outcomes CAD, MYOCARD and HF which form the covariate CV): "CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE"
+  **input**: D4_study_population, concept set datasets of covariates (plus the six concept sets of the three outcomes CAD, MYOCARD and HF which form the covariate CV): "CV","COVCANCER","COVCOPD","COVCKD","COVDIAB","COVOBES","COVSICKLE"
 
- **output**:  D3_study_population_covariates
+ **output**:  D3_study_population_covariates ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_covariates.RData))
 
 In this step information on covariates are added through merge to the study population
 
@@ -65,7 +65,7 @@ In this step information on covariates are added through merge to the study popu
 
   **input**: D4_study_population, D3_study_population_covariates
 
- **output**: D4_study_population_cov
+ **output**: D4_study_population_cov ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_study_population_cov.RData))
 
 In this step age and age band are computed and added to the D3_study_population_covariates dataset
 
@@ -73,7 +73,7 @@ In this step age and age band are computed and added to the D3_study_population_
 
   **input**: D4_study_population, D3_events_ OUTCOME for each outcome, named OUTCOME
 
- **output**:D3_beyond_HOSP_PC_components_ OUTCOME
+ **output**:D3_beyond_HOSP_PC_components_ OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv))
 
 In this step outcomes are splitted in components, beyond those included in HOSP and PC that are involved in D3_components_ OUTCOME ????
 
@@ -81,7 +81,7 @@ In this step outcomes are splitted in components, beyond those included in HOSP 
 
   **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV","COVCANCER","COVCOPD","COVHIV","COVCKD","COVDIAB","COVOBES","COVSICKLE",”IMMUNOSUPPRESSANTS”)
 
- **output**: D3_study_population_DP
+ **output**: D3_study_population_DP. ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData))
 
 In this step for each subject in the study population a covariate for each drug proxy in DRUGS_conceptssets is created if there are at least 2 records during 365 days of lookback.
 
@@ -89,7 +89,7 @@ In this step for each subject in the study population a covariate for each drug 
 
   **input**:D3_study_population_covariates , D3_study_population_DP
 
- **output**: D3_study_population_cov_ALL
+ **output**: D3_study_population_cov_ALL ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D3_study_population_cov_ALL.RData))
 
 In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_population_DP, are merged and for all covariates (drugs or diagnosis) a binary variable cov,"_either_DX_or_DP" is created ?
 
@@ -100,7 +100,7 @@ In this step the 3 files: D4_study_population,D4_study_population_cov,D3_study_p
 
  **input**: D4_study_population_cov, D3_study_population_cov_ALL
 
- **output**: D4_descriptive_dataset_covariates, D4_descriptive_dataset_age, D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80)
+ **output**: D4_descriptive_dataset_covariates ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_descriptive_dataset_covariate.RData)), D4_descriptive_dataset_age ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_descriptive_dataset_age.RData)), D4_descriptive_dataset_ageband(0-19, 20-29, …,70-79, 80) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_descriptive_dataset_ageband.RData))
 
 In this step 4 descriptive tables are produced, describing age ageband,year and covariates distribution.
 
@@ -109,7 +109,7 @@ In this step 4 descriptive tables are produced, describing age ageband,year and 
 
   **input**: for each outcome D3_components_ OUTCOME
 
- **output**: D4_algorithm_comparison_OUTCOME 
+ **output**: D4_algorithm_comparison_OUTCOME ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_algorithm_comparison_ANAPHYL.RData))
 
 
 In this step are created component datasets and figures for each outcome
@@ -118,7 +118,7 @@ In this step are created component datasets and figures for each outcome
 
   **input**: D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes OUTCOME; conceptsets for CONTROL_events
 
- **output**: D3_events_ALL_OUTCOMES, list_outcomes_observed
+ **output**: D3_events_ALL_OUTCOMES, list_outcomes_observed 
 
 In this step a dataset containing persontime computations for all outcomes is produced.
 
