@@ -3,7 +3,7 @@
 
 <ul>
 <li><a href="#t2">D3_components_<i>OUTCOME</i>.RData</a></li>
-<li><a href="#t3">D3_events_<i>OUTCOME</i>.RData</a></li>
+<li><a href="#t3">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
 <li><a href="#t4">D3_selection_criteria.RData</a></li>
 <li><a href="#t5">D3_study_population_DP.RData</a></li>
 <li><a href="#t6">D3_study_population_covariates.RData</a></li>
