@@ -5,7 +5,7 @@
 ## step 01_1: create conceptset datasets (T2.1)
  **input**: tables EVENTS, MEDICINES, SURVEY_OBSERVATIONS, MEDICAL_OBSERVATIONS
 
- **output**: concept set datasets, one per concept set, named after the concept set itself    ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/ANAPHYL_narrow.RData))
+ **output**: concept set datasets, one per concept set, named after the concept set itself   (data model: it is a sequence of records from multiple tables of the Common Data Model) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/ANAPHYL_narrow.RData))
 
 In this step the function [CreateConceptSetDatasets](https://github.com/ARS-toscana/CreateConceptSetDatasets/wiki) is used. The set of input tables are inspected and a group of datasets is created, each corresponding to a concept set. 
 Each dataset contains the records of the input tables that match the corresponding concept set codes.
@@ -22,9 +22,9 @@ In this step the function CreateSpells is used. It takes as input a dataset with
 ## step 02: count codes (T2.2)
  **input**: concept set datasets
 
- **output**: for each concept set XXX, for eaxh year YYYY in the study period, a dataset named D4_XXXcode_countsYYYY  ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output#t2))  ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ANAPHYL_possiblecode_counts2018.csv))
+ **output**: for each concept set XXX, for each year YYYY in the study period, a dataset named D4_XXXcode_countsYYYY  ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output#t2))  ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ANAPHYL_possiblecode_counts2018.csv))
 
-The output contains the
+The output contains the distribution of codes in the concept set dataset, stratified per <i>meaning</i> of the record.
 
 # 03 CREATE EXCLUSION CRITERIA
 
@@ -32,18 +32,18 @@ The output contains the
 
   **input**: PERSONS, D3_output_spells_category, D3_output_spells_overlap
 
- **output**: D3_selection_criteria ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_selection_criteria.RData))
+ **output**: D3_selection_criteria ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t4)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_selection_criteria.RData))
 
-In this step the selection criteria to selected the study population are created.
+This step creates for all persons in the common data model instance the study variables to be used as selection criteria.
 
 # 04 APPLY EXCLUSION CRITERIA
 
 ## step 04: apply exclusion criteria (T3)
   **input**: D3_selection_criteria
 
- **output**: flowchart ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)),  D4_study_population ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_study_population.RData))
+ **output**: flowchart ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)),  D4_study_population (data model) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_study_population.RData))
 
-In this step the selection criteria are applied to select the study population.
+In this step the function CreateFlowchart is used: the selection criteria are applied and the study population is selected. A flochart is created as a byproduct.
 
 # 05 CREATE STUDY VARIABLES
 
