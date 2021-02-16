@@ -14,7 +14,7 @@
 
 2. Click on the green button **"Code"** and choose **Dowload ZIP** to download the whole content in you local computer.
 
-3. Once the folder is unzipped you will find:
+3. Once the folder is unzipped you will find in it:
    - the **to_run.R** file
    - the **"p_"** folders containing the main programming files
    - the **"i_"** folder containing the input files
