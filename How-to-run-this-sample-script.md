@@ -17,9 +17,9 @@
 3. Once the folder is unzipped you will find:
    - the to_run.R file
    - the "p_" folders containing the main programming files
-   - the "i_" folder containig the input files
+   - the "i_" folder containing the input files
    - the "g_" folders containing the generated output (that can be delete as automatically generated every time you run the script)
 
 4. Open the to_run script, select all the content and press the run command on the upper right part of the screen.
 
-5. The 
+5.  
