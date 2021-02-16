@@ -116,9 +116,9 @@ In this step are created component datasets and figures for each outcome
 
 ## step 06_3: create person time (T3)
 
-  **input**: D3_events_OUTCOME_narrow, D3_events_OUTCOME_possible, for all outcomes OUTCOME; conceptsets for CONTROL_events
+  **input**: D4_study_population, D3_events_OUTCOME_TYPE
 
- **output**: D3_events_ALL_OUTCOMES, list_outcomes_observed 
+ **output**: D4_persontime_ALL_OUTCOMES_year ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv))
 
 In this step a dataset containing persontime computations for all outcomes is produced.
 
