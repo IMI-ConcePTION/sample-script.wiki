@@ -23,7 +23,8 @@
 
 #### D3_components_<i>OUTCOME</i>.RData
 
-For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
+For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY).
+
 <table>
 <thead>
 <tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
