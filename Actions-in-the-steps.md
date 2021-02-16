@@ -5,7 +5,7 @@
 ## step 01_1: create conceptset datasets (T2.1)
  **input**: tables EVENTS, MEDICINES, SURVEY_OBSERVATIONS, MEDICAL_OBSERVATIONS
 
- **output**: concept set datasets, one per concept set, named after the concept set itself
+ **output**: concept set datasets, one per concept set, named after the concept set itself    ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/ANAPHYL_narrow.RData))
 
 In this step the set of input tables are inspected and a group of datasets is created, each corresponding to a concept set. 
 Each dataset contains the records of the input tables that match the corresponding concept set codes.
@@ -13,7 +13,7 @@ Each dataset contains the records of the input tables that match the correspondi
 ## step 01_2: create spells (T2.1)
  **input**: OBSERVATION_PERIODS
 
- **output**:  D3_output_spells_category
+ **output**:  D3_output_spells_category   ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/output_spells_category.RData))
 
 In this step the function CreateSpells is used. It takes as input a dataset with multiple time windows per unit of observation (OBSERVATION_PERIODS). The purpose of the function is creating a dataset where the time windows of the each person are disjoint
 
@@ -22,7 +22,7 @@ In this step the function CreateSpells is used. It takes as input a dataset with
 ## step 02: count codes (T2.2)
  **input**: concept set datasets
 
- **output**: for each concept set XXX, for each year YYYY in 2017-2020, a dataset named D4_XXXcode_countsYYYY 
+ **output**: for each concept set XXX, for each year YYYY in 2017-2020, a dataset named D4_XXXcode_countsYYYY   ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ANAPHYL_possiblecode_counts2018.csv))
 
 In this step a dataset for each pair concept set-year, containing code counts is created
 # 03 CREATE EXCLUSION CRITERIA
