@@ -7,7 +7,7 @@
 
  **output**: concept set datasets, one per concept set, named after the concept set itself    ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/ANAPHYL_narrow.RData))
 
-In this step the set of input tables are inspected and a group of datasets is created, each corresponding to a concept set. 
+In this step the function [CreateConceptSetDatasets](https://github.com/ARS-toscana/CreateConceptSetDatasets/wiki) is used. The set of input tables are inspected and a group of datasets is created, each corresponding to a concept set. 
 Each dataset contains the records of the input tables that match the corresponding concept set codes.
 
 ## step 01_2: create spells (T2.1)
