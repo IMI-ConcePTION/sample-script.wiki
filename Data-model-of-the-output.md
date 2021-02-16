@@ -2,9 +2,9 @@
 <br>
 
 <ul>
-<li>flowchart: <a href="#t8">FlowChart.csv</a></li>
 <li>count codes for all concept sets: <a href="#t2">D4_<I>CONCEPTSET</i>code_counts<i>YEAR</i>.csv</a></li>
-<li>detailed comparison between some algortithms for outcomes: <a href="#t3">D4_algorithm_comparison_<i>OUTCOME</i>.csv</a></li>
+<li>flowchart: <a href="#t8">FlowChart.csv</a></li>
+<li>detailed comparison between some algorithms for outcomes: <a href="#t3">D4_algorithm_comparison_<i>OUTCOME</i>.csv</a></li>
 <li>comparison among all meanings and concept sets of all outcomes: <a href="#t1">D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv</a></li>
 <li>descriptive of the population
 <ul>
