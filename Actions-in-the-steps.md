@@ -15,16 +15,17 @@ Each dataset contains the records of the input tables that match the correspondi
 
  **output**:  D3_output_spells_category   ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/output_spells_category.RData))
 
-In this step the function CreateSpells is used. It takes as input a dataset with multiple time windows per unit of observation (OBSERVATION_PERIODS). The purpose of the function is creating a dataset where the time windows of the each person are disjoint
+In this step the function CreateSpells is used. It takes as input a dataset with multiple time windows per unit of observation (OBSERVATION_PERIODS). The output is a datasetof <i>spells</i>, i.e., disjoint periods of time.
 
 # 02 COUNT CODES 
 
 ## step 02: count codes (T2.2)
  **input**: concept set datasets
 
- **output**: for each concept set XXX, for each year YYYY in 2017-2020, a dataset named D4_XXXcode_countsYYYY   ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ANAPHYL_possiblecode_counts2018.csv))
+ **output**: for each concept set XXX, for eaxh year YYYY in the study period, a dataset named D4_XXXcode_countsYYYY  ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output#t2))  ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ANAPHYL_possiblecode_counts2018.csv))
 
-In this step a dataset for each pair concept set-year, containing code counts is created
+The output contains the
+
 # 03 CREATE EXCLUSION CRITERIA
 
 ## step 03: create exclusion criteria (T2)
