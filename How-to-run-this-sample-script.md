@@ -10,12 +10,16 @@
 
 # Action
 
-Go in the **code** section of the repository "sample script". 
+1. Go in the **code** section of the repository. 
 
-Click on the green button "Code" and choose Dowload ZIP to dowload the whole content in you local computer.
+2. Click on the green button "Code" and choose **Dowload ZIP** to download the whole content in you local computer.
 
-Unzip the folder and open it. Yoy will see some folders whose name starts with "g_". 
+3. Once the folder is unzipped you will find:
+   - the to_run.R file
+   - the "p_" folders containing the main programming files
+   - the "i_" folder containig the input files
+   - the "g_" folders containing the generated output (that can be delete as automatically generated every time you run the script)
 
-They are the generated folders containing the output files of the script. If you want you can delete them as they will be regenerated when you run the script.
+4. Open the to_run script, select all the content and press the run command on the upper right part of the screen.
 
-Open the to_run script, select all the content and press the run command on the upper right part of the screen.
+5. The 
