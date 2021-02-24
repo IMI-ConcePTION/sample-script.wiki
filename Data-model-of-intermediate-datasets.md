@@ -1,16 +1,22 @@
 ## <a name="inter_list"></a> Data model of intermediate datasets
 <br>
 
+### Intermediate datasets
+
 <ul>
 <li><a href="#t2">D3_components_<i>OUTCOME</i>.RData</a></li>
 <li><a href="#t3">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
 <li><a href="#t4">D3_selection_criteria.RData</a></li>
-<li><a href="#t5">D3_study_population_DP.RData</a></li>
 <li><a href="#t6">D3_study_population_covariates.RData</a></li>
 <li><a href="#t7">D4_algorithm_comparison_<i>OUTCOMES</i>_intermediate.RData</a></li>
 </ul>
 
+### Preliminary datasets
 
+<ul>
+<li>...</li>
+<li><a href="#t5">D3_study_population_DP.RData</a></li>
+</ul>
 
 <a name="t2"></a><hr />
 <br>
