@@ -15,37 +15,7 @@
 <li>comparison among all meanings and concept sets of all outcomes: <a href="#t1">D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv</a></li>
 <li>person time and occurrence of outcomes: <a href="#t7">D4_persontime_ALL_OUTCOMES_year.csv</a></li>
 </ul>
-<a name="t1"></a><hr />
-<br>
-<br>
-<br>
 
- #### D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv
-
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv) <br>
-
-For each <i>OUTCOME</i>* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
-
-
-<table>
-<thead>
-<tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
-</thead>
-<tbody>
-
-<tr><td><I>TYPE_MEANING</I></td><td>	<I>TYPE</I>:<br> possible or narrow;<br><br> <I>MEANING</I>:<br> whatever is in the meaning_of_events column</td><td></td><td></td><td>binary</td><td></td></tr>
-<tr><td>to_drop</td><td></td><td>1= person to drop<br><br>0= person to keep</td><td>1=for those sucjects who had at least one component >0 in the previous year <br><br>0= otherwise</td><td>binary</td><td>	</td></tr>
-<tr><td>N</td><td></td><td></td><td>Number of subjects</td><td>	integer</td><td></td></tr>
-
-
-</tbody>
-</table>
-*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
-
-<a href="#output_list"> Back to list </a>
-<br>
-<br>
-<br>
 <a name="t2"></a><hr />
 <br>
 <br>
@@ -75,61 +45,45 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
 <br>
 <br>
 <br>
-<a name="t3"></a><hr />
+<a name="t8"></a> <hr />
 <br>
 <br>
 <br>
 
- #### D4_algorithm_comparison_<i>OUTCOME</i>.csv
+ #### FlowChart.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)-->
+<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)-->
 
+Every row refers to an exclusion criterion
 <table>
 <thead>
-<tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
+<tr><th>Variable name </th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
 </thead>
 <tbody>
+<tr><td>A_sex_or_birth_date_missing</td><td>	0 = to be included<br>
+1= to be excluded</td><td>	Quality check: sex or birth date mssing</td><td>	integer</td><td>	</td></tr>
+<tr><td>B_birth_date_absurd</td><td>	0 = to be included<br>
+1= to be excluded</td><td>	Quality check: birth date absurd</td><td>	integer</td><td>	</td></tr>
+<tr><td>C_not_female</td><td>	0 = to be included <br>
+1= to be excluded</td><td>	The person is not female</td><td>	integer</td><td>	</td></tr>
+<tr><td>D_not_in_fertile_age_at_study_entry_date</td><td>	0 = to be included<br>
+1= to be excluded</td><td>	The female had age less than 12 or higher than 55</td><td>	integer</td><td>	</td></tr>
+<tr><td>E_insufficient_run_in</td><td>	0 = to be included<br>
+1= to be excluded</td><td>	The female had insufficient look back period (5 years) </td><td>	integer</td><td>	</td></tr>
 
-<tr><td>ord_alg</td><td>	</td><td>	Components: <br>
-“1: narrow HOSP”<br>
-“2: narrow PC”<br>
-“3: possible HOSP”<br>
-“4: possible PC”<br>
-<br>
-Composites: <br>
-“5: 1 OR 3”<br>
-“6: 1 OR 2”<br>
-“7: 3 OR 4” <br>
-“8: 5 OR 2” <br>
-“9: 5 OR 4” <br>
-“10: 2 OR 4” <br>
-“11: 5 OR 10” <br>
-“12: 6 OR 7” </td><td>	Component and composite algorithms analysed</td><td>	string</td><td>	</td></tr>
-<tr><td>N_00</td><td>	</td><td>	</td><td>	Number of persons not detected by either algorithms</td><td>	integer</td><td>	</td></tr>
-<tr><td>N_</td><td>	</td><td>	</td><td>	Number of persons detected by no algorithm</td><td>	integer</td><td>	</td></tr>
-<tr><td>N_pop</td><td>	</td><td>	</td><td>	Number of persons in the population during the year, with no components in the previous year</td><td>	integer</td><td>	</td></tr>
-<tr><td>N_10</td><td>	</td><td>	</td><td>	Number of persons detected only by the first member of the ‘OR’ expression (Algorithm A) or by the algorithm if it is a component</td><td>	integer</td><td>	</td></tr>
-<tr><td>N_11</td><td>	</td><td>	</td><td>	Number of persons detected both by Algorithm_A and Algorithm_B</td><td>	integer</td><td>	</td></tr>
-<tr><td>N_01</td><td>	</td><td>	</td><td>	Number of persons detected only by the second member of the ‘OR’ expression (Algorithm B) </td><td>	integer</td><td>	</td></tr>
-<tr><td>ord_algA</td><td>	</td><td>	- : if row of components
-number: number in according with algA</td><td>	Number of algorithm corresponding to A</td><td>	integer</td><td>	</td></tr>
-<tr><td>ord_algB</td><td>	</td><td>	- : if row of components
-number: number in according with algB</td><td>	Number of algorithm corresponding to B</td><td>	integer</td><td>	</td></tr>
-<tr><td>PROP_</td><td>	</td><td>	</td><td>	Proportion of individuals in the algorithms over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
-<tr><td>PROP_10</td><td>	</td><td>	</td><td>	Proportion of individuals detected only by Algorithm A over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
-<tr><td>PROP_11</td><td>	</td><td>	</td><td>	Proportion of individuals detected by both algorithms over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
-<tr><td>PROP_01</td><td>	</td><td>	</td><td>	Proportion of individuals detected only by Algorithm B over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
+<tr><td>F_death_before_study_entry</td><td>	0 = to be included<br> 1= to be excluded	</td><td>	The female died before entering the study</td><td>	integer</td><td>	</td></tr>
 
+<tr><td>N</td><td>	</td><td>	Number of people with the corresponding combination of the previous variables</td><td>	integer</td><td>	</td></tr>
 
 </tbody>
-</table>
-*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL<br>
+</table><br>
 <a href="#output_list"> Back to list </a>
 
 
 <br>
 <br>
 <br>
+
 <a name="t4"></a><hr />
 <br>
 <br>
@@ -220,7 +174,91 @@ Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 <br>
 <br>
 <br>
-<a name="t7"></a><hr />
+<a name="t3"></a><hr />
+<br>
+<br>
+<br>
+
+ #### D4_algorithm_comparison_<i>OUTCOME</i>.csv
+
+<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)-->
+
+<table>
+<thead>
+<tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>ord_alg</td><td>	</td><td>	Components: <br>
+“1: narrow HOSP”<br>
+“2: narrow PC”<br>
+“3: possible HOSP”<br>
+“4: possible PC”<br>
+<br>
+Composites: <br>
+“5: 1 OR 3”<br>
+“6: 1 OR 2”<br>
+“7: 3 OR 4” <br>
+“8: 5 OR 2” <br>
+“9: 5 OR 4” <br>
+“10: 2 OR 4” <br>
+“11: 5 OR 10” <br>
+“12: 6 OR 7” </td><td>	Component and composite algorithms analysed</td><td>	string</td><td>	</td></tr>
+<tr><td>N_00</td><td>	</td><td>	</td><td>	Number of persons not detected by either algorithms</td><td>	integer</td><td>	</td></tr>
+<tr><td>N_</td><td>	</td><td>	</td><td>	Number of persons detected by no algorithm</td><td>	integer</td><td>	</td></tr>
+<tr><td>N_pop</td><td>	</td><td>	</td><td>	Number of persons in the population during the year, with no components in the previous year</td><td>	integer</td><td>	</td></tr>
+<tr><td>N_10</td><td>	</td><td>	</td><td>	Number of persons detected only by the first member of the ‘OR’ expression (Algorithm A) or by the algorithm if it is a component</td><td>	integer</td><td>	</td></tr>
+<tr><td>N_11</td><td>	</td><td>	</td><td>	Number of persons detected both by Algorithm_A and Algorithm_B</td><td>	integer</td><td>	</td></tr>
+<tr><td>N_01</td><td>	</td><td>	</td><td>	Number of persons detected only by the second member of the ‘OR’ expression (Algorithm B) </td><td>	integer</td><td>	</td></tr>
+<tr><td>ord_algA</td><td>	</td><td>	- : if row of components
+number: number in according with algA</td><td>	Number of algorithm corresponding to A</td><td>	integer</td><td>	</td></tr>
+<tr><td>ord_algB</td><td>	</td><td>	- : if row of components
+number: number in according with algB</td><td>	Number of algorithm corresponding to B</td><td>	integer</td><td>	</td></tr>
+<tr><td>PROP_</td><td>	</td><td>	</td><td>	Proportion of individuals in the algorithms over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
+<tr><td>PROP_10</td><td>	</td><td>	</td><td>	Proportion of individuals detected only by Algorithm A over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
+<tr><td>PROP_11</td><td>	</td><td>	</td><td>	Proportion of individuals detected by both algorithms over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
+<tr><td>PROP_01</td><td>	</td><td>	</td><td>	Proportion of individuals detected only by Algorithm B over individuals in the population *100</td><td>	numeric</td><td>	</td></tr>
+
+
+</tbody>
+</table>
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL<br>
+<a href="#output_list"> Back to list </a>
+
+
+<br>
+<br>
+<br><a name="t1"></a><hr />
+<br>
+<br>
+<br>
+
+ #### D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv) <br>
+
+For each <i>OUTCOME</i>* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
+
+
+<table>
+<thead>
+<tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td><I>TYPE_MEANING</I></td><td>	<I>TYPE</I>:<br> possible or narrow;<br><br> <I>MEANING</I>:<br> whatever is in the meaning_of_events column</td><td></td><td></td><td>binary</td><td></td></tr>
+<tr><td>to_drop</td><td></td><td>1= person to drop<br><br>0= person to keep</td><td>1=for those sucjects who had at least one component >0 in the previous year <br><br>0= otherwise</td><td>binary</td><td>	</td></tr>
+<tr><td>N</td><td></td><td></td><td>Number of subjects</td><td>	integer</td><td></td></tr>
+
+
+</tbody>
+</table>
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL
+
+<a href="#output_list"> Back to list </a>
+<br>
+<br>
+<br><a name="t7"></a><hr />
 <br>
 <br>
 <br>
@@ -254,42 +292,4 @@ Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 <br>
 <br>
 <br>
-<a name="t8"></a> <hr />
-<br>
-<br>
-<br>
-
- #### FlowChart.csv
-
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)-->
-
-Every row refers to an exclusion criterion
-<table>
-<thead>
-<tr><th>Variable name </th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
-</thead>
-<tbody>
-<tr><td>A_sex_or_birth_date_missing</td><td>	0 = to be included<br>
-1= to be excluded</td><td>	Quality check: sex or birth date mssing</td><td>	integer</td><td>	</td></tr>
-<tr><td>B_birth_date_absurd</td><td>	0 = to be included<br>
-1= to be excluded</td><td>	Quality check: birth date absurd</td><td>	integer</td><td>	</td></tr>
-<tr><td>C_not_female</td><td>	0 = to be included <br>
-1= to be excluded</td><td>	The person is not female</td><td>	integer</td><td>	</td></tr>
-<tr><td>D_not_in_fertile_age_at_study_entry_date</td><td>	0 = to be included<br>
-1= to be excluded</td><td>	The female had age less than 12 or higher than 55</td><td>	integer</td><td>	</td></tr>
-<tr><td>E_insufficient_run_in</td><td>	0 = to be included<br>
-1= to be excluded</td><td>	The female had insufficient look back period (5 years) </td><td>	integer</td><td>	</td></tr>
-
-<tr><td>F_death_before_study_entry</td><td>	0 = to be included<br> 1= to be excluded	</td><td>	The female died before entering the study</td><td>	integer</td><td>	</td></tr>
-
-<tr><td>N</td><td>	</td><td>	Number of people with the corresponding combination of the previous variables</td><td>	integer</td><td>	</td></tr>
-
-</tbody>
-</table><br>
-<a href="#output_list"> Back to list </a>
-
-
-<br>
-<br>
-<br>
-<hr />
+</hr>
