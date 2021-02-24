@@ -5,7 +5,7 @@
 
 <ul>
 <li><a href="#t2">D3_components_<i>OUTCOME</i>.RData</a></li>
-<li><a href="#t3">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
+<li><a href="#t8">D3_events_ALL_OUTCOMES.RData</a></li>
 <li><a href="#t4">D3_selection_criteria.RData</a></li>
 <li><a href="#t6">D3_study_population_covariates.RData</a></li>
 <li><a href="#t7">D4_algorithm_comparison_<i>OUTCOMES</i>_intermediate.RData</a></li>
@@ -15,18 +15,24 @@
 
 <ul>
 <li>...</li>
+<li><a href="#t3">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
 <li><a href="#t5">D3_study_population_DP.RData</a></li>
 </ul>
+
+
+
+<a name="t8"></a><hr />
+<br>
+<br>
+<br> 
+#### D3_events_ALL_OUTCOMES.RData
+
+...
 
 <a name="t2"></a><hr />
 <br>
 <br>
 <br> 
-
-
-
-
-
 #### D3_components_<i>OUTCOME</i>.RData
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY).
