@@ -189,6 +189,8 @@ Unit of observation: all PERSONS
 
 #### D3_study_population_DP.RData
 
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData)
+
 All <i>DP</i> variables at study entry of all PERSONS in study 
 <table>
 <thead>
@@ -220,6 +222,8 @@ All <i>DP</i> variables at study entry of all PERSONS in study
 
 
 #### D3_study_population_covariates.RData
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_covariates.RData)
 
 Unit of observation: persons in the study population <br>
 Observations: once <br>
@@ -254,6 +258,7 @@ Study variables: study entry date, covariates at baseline <br>
 
 #### D4_algorithm_comparison_<i>OUTCOMES</I>_intermediate.RData
 
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D4_algorithm_comparison_ANAPHYL_intermediate.RData)
 
 <table>
 <thead>
