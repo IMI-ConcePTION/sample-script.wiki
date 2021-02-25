@@ -25,6 +25,8 @@
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ALI_narrowcode_counts2018.csv)
 
+UO: each <I>CODVAR</I> for each <I>meaning_of_event</I>
+
 For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each YEAR in the study period, this table counts the occurrence of each code, stratified per meaning
 <table>
 <thead>
@@ -53,6 +55,8 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
  #### FlowChart.csv
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)
+
+UO: Exclusion criteria applied
 
 Every row refers to an exclusion criterion
 <table>
@@ -125,6 +129,8 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
   #### D4_descriptive_dataset_ageband.csv
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)
+
+UO: each age band
 
 Occurrences of agebands at study entry, for all the population
 <table>
