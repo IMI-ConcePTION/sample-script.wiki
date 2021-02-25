@@ -27,6 +27,7 @@
 <br> 
 #### D3_events_ALL_OUTCOMES.RData
 
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
 ...
 
 <a name="t2"></a><hr />
@@ -34,6 +35,8 @@
 <br>
 <br> 
 #### D3_components_<i>OUTCOME</i>.RData
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY).
 
@@ -74,7 +77,9 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 
 
-#### D3_events_<i>OUTCOME</i>.RData
+#### D3_events_<i>OUTCOME_TYPE</i>.RData
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData)
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
 
@@ -127,6 +132,8 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 
 #### D3_selection_criteria.RData
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_selection_criteria.RData)
 
 Unit of observation: all PERSONS
 
