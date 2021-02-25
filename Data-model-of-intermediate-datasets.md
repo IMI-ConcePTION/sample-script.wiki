@@ -28,8 +28,28 @@
 #### D3_events_ALL_OUTCOMES.RData
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
-...
 
+UO: each person_id for each different name_event
+
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td> person_id </td><td>	unique person identifier </td><td>	from cdm </td><td>	</td><td>	</td></tr>
+<tr><td> name_event </td><td>	Name of the event experienced </td><td>	</td><td>	string </td><td>	</td></tr>
+<tr><td> date_event </td><td>	date at which the subject experiences the event </td><td>	 yyyy-mm-dd  </td><td>	date </td><td>	</td></tr>
+
+</tbody>
+</table>
+
+<a href="#inter_list"> Back to list </a> 
+
+
+<br>
+<br>
+<br>
 <a name="t2"></a><hr />
 <br>
 <br>
