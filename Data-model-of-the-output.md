@@ -52,7 +52,7 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
 
  #### FlowChart.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)
 
 Every row refers to an exclusion criterion
 <table>
@@ -91,7 +91,7 @@ Every row refers to an exclusion criterion
 
   #### D4_descriptive_dataset_age.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)
 
 Descriptive of age at study entry, for all the population
 <table>
@@ -124,7 +124,7 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
 
   #### D4_descriptive_dataset_ageband.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)
 
 Occurrences of agebands at study entry, for all the population
 <table>
@@ -151,7 +151,7 @@ Occurrences of agebands at study entry, for all the population
 
  #### D4_descriptive_dataset_covariate.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)
 
 Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 <table>
@@ -181,7 +181,7 @@ Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 
  #### D4_algorithm_comparison_<i>OUTCOME</i>.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_AKI.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_ANAPHYL.csv)
 
 <table>
 <thead>
@@ -266,7 +266,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 
  #### D4_persontime_ALL_OUTCOMES_year.csv
 
-<!--[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv)-->
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv)
 
 <table>
 <thead>
