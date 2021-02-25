@@ -189,6 +189,8 @@ Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_ANAPHYL.csv)
 
+UO: algorithm (component and non-component)
+
 <table>
 <thead>
 <tr><th>Variable name </th><th>	Dictionary of variable name</th><th>	Dictionary of variable</th><th>	Description</th><th>	Format</th><th>	Notes</th></tr>
