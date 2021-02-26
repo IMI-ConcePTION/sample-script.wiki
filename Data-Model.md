@@ -2,7 +2,7 @@
 A ConcePTION script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produces as output. 
 This page described the data models of such datasets. Datasets are divided into three groups: 
 
-* datasets to be exported, 
+* [datasets to be exported](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-Model#output_list), 
 * output datasets,
 * preliminary datasets
 
