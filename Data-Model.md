@@ -1,6 +1,10 @@
 
-A ConcePTION script is composed of multiple steps that work sequentially. In each of these steps one or more datasets are required as input and one or more new datasets are returned. 
-The data models of the various dataset used in the script are reported in this page, divided into three groups: **data model of the output** (of the datasets returned by the main script), **data model of the intermediate step** (of the datasets returned by a step) and **data model of the preliminary dataset** (of a functional dataset of an intermediate step).
+A ConcePTION script is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produces as output. 
+This page described the data models of such datasets. Datasets are divided into three groups: 
+
+* datasets to be exported, 
+* output datasets,
+* preliminary datasets
 
 ## <a name="output_list"></a> Data model of the output
 <br>
