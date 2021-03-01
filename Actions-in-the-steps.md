@@ -2,7 +2,7 @@
 # 01 RETRIEVE RECORDS FROM CDM
 
 
-## step 01_1: create conceptset datasets (T2.1)
+## [step 01_1](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_01_1_T2.1_create_conceptset_datasets.R): create conceptset datasets (T2.1)
  **input**: tables EVENTS, MEDICINES, SURVEY_OBSERVATIONS, MEDICAL_OBSERVATIONS
 
  **output**: concept set datasets, one per concept set, named after the concept set itself   (data model: it is a sequence of records from multiple tables of the Common Data Model) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/ANAPHYL_narrow.RData))
@@ -10,7 +10,7 @@
 In this step the function [CreateConceptSetDatasets](https://github.com/ARS-toscana/CreateConceptSetDatasets/wiki) is used. The set of input tables are inspected and a group of datasets is created, each corresponding to a concept set. 
 Each dataset contains the records of the input tables that match the corresponding concept set codes.
 
-## step 01_2: create spells (T2.1)
+## [step 01_2](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_01_2_T2.1_create_spells.R): create spells (T2.1)
  **input**: OBSERVATION_PERIODS
 
  **output**:  D3_output_spells_category   ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_fromCDM/output_spells_category.RData))
@@ -19,7 +19,7 @@ In this step the function CreateSpells is used. It takes as input a dataset with
 
 # 02 COUNT CODES 
 
-## step 02: count codes (T2.2)
+## [step 02](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_02_T2.2_count_codes.R): count codes (T2.2)
  **input**: concept set datasets
 
  **output**: for each concept set XXX, for each year YYYY in the study period, a dataset named D4_XXXcode_countsYYYY  ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-the-output#t2))  ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ANAPHYL_possiblecode_counts2018.csv))
@@ -28,7 +28,7 @@ The output contains the distribution of codes in the concept set dataset, strati
 
 # 03 CREATE EXCLUSION CRITERIA
 
-## step 03: create exclusion criteria (T2)
+## [step 03](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_03_T2_create_exclusion_criteria.R): create exclusion criteria (T2)
 
   **input**: PERSONS, D3_output_spells_category, D3_output_spells_overlap
 
@@ -38,7 +38,7 @@ This step creates for all persons in the common data model instance the study va
 
 # 04 APPLY EXCLUSION CRITERIA
 
-## step 04: apply exclusion criteria (T3)
+## [step 04](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_04_T3_apply_exclusion_criteria.R): apply exclusion criteria (T3)
   **input**: D3_selection_criteria
 
  **output**: flowchart ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)),  D4_study_population (data model) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_output/D4_study_population.RData))
@@ -47,14 +47,14 @@ In this step the function CreateFlowchart is used: the selection criteria are ap
 
 # 05 CREATE STUDY VARIABLES
 
-## step 05_1: components (T2.2)
+## [step 05_1](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_05_1_T2.2_components.R): components (T2.2)
   **input**: concept set datasets of outcomes (narrow and broad), D4_study_population
 
  **output**: for each outcome <i>OUTCOME</i>,  D3_events_<i>OUTCOME</i>_<i>TYPE</i> ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t3)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData)) and D3_components_<i>OUTCOME</i> ([data model](https://github.com/IMI-ConcePTION/sample-script/wiki/Data-model-of-intermediate-datasets#t2)) ([example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)) 
 
 In this step the function MergeFilterAndCollapse is used. All outcomes occurred to the persons in the study population during the study period or during lookback are listed. Moreover, components for narrow and broad concept sets, for HOSP and PC meanings, are created
 
-## step 05_2: covariates (T2.2)
+## [step 05_2](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_05_2_T2.2_covariates.R): covariates (T2.2)
 
   **input**: D4_study_population, concept set datasets of covariates (plus the six concept sets of the three outcomes CAD, MYOCARD and HF which form the covariate CV): "CV","COVCANCER","COVCOPD","COVCKD","COVDIAB","COVOBES","COVSICKLE"
 
@@ -62,7 +62,7 @@ In this step the function MergeFilterAndCollapse is used. All outcomes occurred 
 
 In this step information on covariates are added through merge to the study population
 
-## step 05_3: baseline characteristics (T2.3)
+## [step 05_3](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_05_3_T2.3_baseline_characteristics.R): baseline characteristics (T2.3)
 
   **input**: D4_study_population, D3_study_population_covariates
 
@@ -70,7 +70,7 @@ In this step information on covariates are added through merge to the study popu
 
 In this step age and age band are computed and added to the D3_study_population_covariates dataset
 
-## step 05_4: components beyond HOSP and PC (T2.2)
+## [step 05_4](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_05_4_T2.2_components_beyond_HOSP_and_PC.R): components beyond HOSP and PC (T2.2)
 
   **input**: D4_study_population, D3_events_ OUTCOME for each outcome, named OUTCOME
 
@@ -78,7 +78,7 @@ In this step age and age band are computed and added to the D3_study_population_
 
 In this step outcomes are split in components, beyond those included in HOSP and PC that are involved in D3_components_ OUTCOME
 
-## step 05_5: drugs prescribed at baseline (T2.2)
+## [step 05_5](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_05_5_T2.2_DP_at_baseline.R): drugs prescribed at baseline (T2.2)
 
   **input**: D4_study_population, concept set datasets in DRUGS_conceptssets ("CV", "COVCOPD", "COVCKD", "COVDIAB")
 
@@ -86,7 +86,7 @@ In this step outcomes are split in components, beyond those included in HOSP and
 
 In this step for each subject in the study population a covariate for each drug proxy in DRUGS_conceptssets is created if there are at least 2 records during 365 days of lookback.
 
-## step 05_6: ALL covariates at baseline (T2.3)
+## [step 05_6](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_05_6_T2.3_ALL_covariates_at_baseline.R): ALL covariates at baseline (T2.3)
 
   **input**: D3_study_population_covariates, D3_study_population_DP
 
@@ -97,7 +97,7 @@ In this step the three input files are merged and for all covariates a binary va
 
 # 06 CREATE D4s
 
-## step 06_1: aggregate baseline characteristics (T3)
+## [step 06_1](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_06_1_T3_aggregate_baseline_characteristics.R): aggregate baseline characteristics (T3)
 
  **input**: D4_study_population_cov, D3_study_population_cov_ALL
 
@@ -106,7 +106,7 @@ In this step the three input files are merged and for all covariates a binary va
 In this step 4 descriptive tables are produced, describing age ageband,year and covariates distribution.
 
 
-## step 06_2: apply component strategy (T3)
+## [step 06_2](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_06_2_T3_apply_component_strategy.R): apply component strategy (T3)
 
   **input**: for each outcome D3_components_ OUTCOME
 
@@ -114,7 +114,7 @@ In this step 4 descriptive tables are produced, describing age ageband,year and 
 
 In this step the function ApplyComponentStrategy is used. Component datasets and figures are created for each outcome
 
-## step 06_3: create person time (T3)
+## [step 06_3](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_06_3_T3_create_events_all_outcomes.R): create person time (T3)
 
   **input**: D4_study_population, D3_events_OUTCOME_TYPE
 
