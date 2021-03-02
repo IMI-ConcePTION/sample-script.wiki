@@ -228,7 +228,7 @@ All <i>DP</i> variables at study entry of all PERSONS in study
 </table>
 
 *** <i>DP</i> in DRUGS_conceptsets may be: DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB <br>
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 <br>
 <br>
 <br>
