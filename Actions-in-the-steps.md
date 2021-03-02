@@ -121,7 +121,7 @@ In this step the function ApplyComponentStrategy is used. Component datasets and
 
  **output**: list_outcomes_observed,D3_events_ALL_OUTCOMES
 
-
+In this step a list containing all observed outcomes and a dataset with all outcomes are created.
 
 ## [step 06_4](https://github.com/IMI-ConcePTION/sample-script/blob/main/p_steps/step_06_4_T3_create_person_time.R): create person time (T3)
 
