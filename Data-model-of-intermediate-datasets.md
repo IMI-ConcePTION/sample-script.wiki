@@ -20,36 +20,6 @@
 </ul>
 
 
-
-<a name="t8"></a><hr/>
-<br>
-<br>
-<br> 
-#### D3_events_ALL_OUTCOMES.RData
-
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
-
-UO: each person_id for each different name_event
-
-<table>
-<thead>
-<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
-</thead>
-<tbody>
-
-<tr><td> person_id </td><td>	unique person identifier </td><td>	from cdm </td><td>	</td><td>	</td></tr>
-<tr><td> name_event </td><td>	Name of the event experienced </td><td>	</td><td>	string </td><td>	</td></tr>
-<tr><td> date_event </td><td>	date at which the subject experiences the event </td><td>	 yyyy-mm-dd  </td><td>	date </td><td>	</td></tr>
-
-</tbody>
-</table>
-
-<a href="#main_list"> Back to list </a> 
-
-
-<br>
-<br>
-<br>
 <a name="t2"></a><hr />
 <br>
 <br>
@@ -88,20 +58,18 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 <br>
 <br>
 <br>
-<a name="t3"></a><hr />
+
+
+
+<a name="t8"></a><hr/>
 <br>
 <br>
-<br>
+<br> 
+#### D3_events_ALL_OUTCOMES.RData
 
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
 
-
-
-
-#### D3_events_<i>OUTCOME_TYPE</i>.RData
-
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData)
-
-For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
+UO: each person_id for each different name_event
 
 <table>
 <thead>
@@ -109,36 +77,16 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 </thead>
 <tbody>
 
-<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>date</td><td>	</td><td>	yyyymmdd</td><td>  	date</td><td>	</td></tr >
-<tr><td>end_date_record</td><td>	</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
-<tr><td>codvar</td><td>	All the codes in the concept set</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>event_record_vocabulary</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>text_linked_to_event_code</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>event_free_text</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>present_on_admission</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>meaning_of_event</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>origin_of_event</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>visit_occurrence_id </td><td> 	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>Col</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>Table_cdm</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
-<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
-<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no
-<br>1= yes </td><td>	binary</td><td>	</td></tr >
-<br><tr><td><I>OUTCOME_TYPE</I>_PC_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no<br>
-1= yes </td><td>	binary</td><td>	</td></tr >
-<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
-1= yes </td><td>	binary</td><td>	</td></tr >
-<tr><td><I>OUTCOME_TYPE</I>_PC_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
-1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td> person_id </td><td>	unique person identifier </td><td>	from cdm </td><td>	</td><td>	</td></tr>
+<tr><td> name_event </td><td>	Name of the event experienced </td><td>	</td><td>	string </td><td>	</td></tr>
+<tr><td> date_event </td><td>	date at which the subject experiences the event </td><td>	 yyyy-mm-dd  </td><td>	date </td><td>	</td></tr>
 
 </tbody>
 </table>
 
-*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL <br>
-** <I>TYPE</I> may be equal to: narrow or broad
-
 <a href="#main_list"> Back to list </a> 
+
+
 <br>
 <br>
 <br>
@@ -198,40 +146,7 @@ Unit of observation: all PERSONS
 <br>
 <br>
 <br>
-<a name="t5"></a><hr />
-<br>
-<br>
-<br>
 
-
-
-
-
-#### D3_study_population_DP.RData
-
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData)
-
-All <i>DP</i> variables at study entry of all PERSONS in study 
-<table>
-<thead>
-<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
-</thead>
-<tbody>
-
-<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
-<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
-<tr><td><i>DP</i>_at_study_entry</td><td>	whether the person had xxx recorded during one year of lookback</td><td>	0=no<br>
-1=yes </td><td>	binary</td><td>	</td></tr >
-
-
-</tbody>
-</table>
-
-*** <i>DP</i> in DRUGS_conceptsets may be: DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB <br>
-<a href="#main_list"> Back to list </a> 
-<br>
-<br>
-<br>
 <a name="t6"></a><hr />
 <br>
 <br>
@@ -310,5 +225,93 @@ Study variables: study entry date, covariates at baseline <br>
 <hr />
 
 
+<a name="t3"></a><hr />
+<br>
+<br>
+<br>
 
 
+
+
+
+#### D3_events_<i>OUTCOME_TYPE</i>.RData
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData)
+
+For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
+
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>date</td><td>	</td><td>	yyyymmdd</td><td>  	date</td><td>	</td></tr >
+<tr><td>end_date_record</td><td>	</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
+<tr><td>codvar</td><td>	All the codes in the concept set</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>event_record_vocabulary</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>text_linked_to_event_code</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>event_free_text</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>present_on_admission</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>meaning_of_event</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>origin_of_event</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>visit_occurrence_id </td><td> 	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>Col</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>Table_cdm</td><td>	</td><td>	from cdm</td><td>	string</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd</td><td>	date</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no
+<br>1= yes </td><td>	binary</td><td>	</td></tr >
+<br><tr><td><I>OUTCOME_TYPE</I>_PC_YYYY</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during first study year</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_HOSP_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+<tr><td><I>OUTCOME_TYPE</I>_PC_YYYY-1</td><td>	whether the person had <I>OUTCOME_TYPE</I> recorded during one year of lookback</td><td>	0= no<br>
+1= yes </td><td>	binary</td><td>	</td></tr >
+
+</tbody>
+</table>
+
+*<I>OUTCOME</I> may be equal to: ALI, ANAPHYL <br>
+** <I>TYPE</I> may be equal to: narrow or broad
+
+<a href="#main_list"> Back to list </a> 
+<br>
+<br>
+<br>
+
+
+<a name="t5"></a><hr />
+<br>
+<br>
+<br>
+
+
+
+
+
+#### D3_study_population_DP.RData
+
+[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData)
+
+All <i>DP</i> variables at study entry of all PERSONS in study 
+<table>
+<thead>
+<tr><th>Variable</th><th>Description</th><th>Vocabulary</th><th>Format</th><th>Notes</th></tr>
+</thead>
+<tbody>
+
+<tr><td>person_id</td><td>	unique person identifier</td><td>	from cdm</td><td>	</td><td>	</td></tr >
+<tr><td>study_entry_date</td><td>	date at which subject enters the study, based upon study period, observation periods, and inclusion criteria</td><td>	yyyymmdd  </td><td>	date</td><td>	</td></tr >
+<tr><td><i>DP</i>_at_study_entry</td><td>	whether the person had xxx recorded during one year of lookback</td><td>	0=no<br>
+1=yes </td><td>	binary</td><td>	</td></tr >
+
+
+</tbody>
+</table>
+
+*** <i>DP</i> in DRUGS_conceptsets may be: DP_CVD, DP_COVCKD, DP_COVCOPD, DP_COVDIAB <br>
+<a href="#main_list"> Back to list </a> 
+<br>
+<br>
+<br>
