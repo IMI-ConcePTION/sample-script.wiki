@@ -4,26 +4,30 @@
 ### Intermediate datasets
 
 <ul>
-<li><a href="#t2">D3_components_<i>OUTCOME</i>.RData</a></li>
-<li><a href="#t8">D3_events_ALL_OUTCOMES.RData</a></li>
-<li><a href="#t4">D3_selection_criteria.RData</a></li>
-<li><a href="#t6">D3_study_population_covariates.RData</a></li>
-<li><a href="#t7">D4_algorithm_comparison_<i>OUTCOMES</i>_intermediate.RData</a></li>
+<li><a href="#t2_1">D3_components_<i>OUTCOME</i>.RData</a></li>
+<li><a href="#t2_2">D3_events_ALL_OUTCOMES.RData</a></li>
+<li><a href="#t2_3">D3_selection_criteria.RData</a></li>
+<li><a href="#t2_4">D3_study_population_covariates.RData</a></li>
+<li><a href="#t2_5">D4_algorithm_comparison_<i>OUTCOMES</i>_intermediate.RData</a></li>
 </ul>
 
 ### Preliminary datasets
 
 <ul>
 <li>...</li>
-<li><a href="#t3">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
-<li><a href="#t5">D3_study_population_DP.RData</a></li>
+<li><a href="#t2_6">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
+<li><a href="#t2_7">D3_study_population_DP.RData</a></li>
 </ul>
 
-
-<a name="t2"></a><hr />
+<br>
+<br>
+<br>
+<a name="t2_1"></a><hr />
 <br>
 <br>
 <br> 
+
+
 #### D3_components_<i>OUTCOME</i>.RData
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)
@@ -55,16 +59,17 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 
 <a href="#main_list"> Back to list </a> 
+
+
 <br>
 <br>
 <br>
-
-
-
-<a name="t8"></a><hr/>
+<a name="t2_2"></a><hr/>
 <br>
 <br>
 <br> 
+
+
 #### D3_events_ALL_OUTCOMES.RData
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
@@ -90,7 +95,7 @@ UO: each person_id for each different name_event
 <br>
 <br>
 <br>
-<a name="t4"></a><hr />
+<a name="t2_3"></a><hr />
 <br>
 <br>
 <br>
@@ -143,11 +148,12 @@ Unit of observation: all PERSONS
 </table>
 
 <a href="#main_list"> Back to list </a> 
-<br>
-<br>
-<br>
 
-<a name="t6"></a><hr />
+
+<br>
+<br>
+<br>
+<a name="t2_4"></a><hr />
 <br>
 <br>
 <br>
@@ -179,10 +185,12 @@ Study variables: study entry date, covariates at baseline <br>
 **** <i>COVARIATE</I> in CV, COVCOPD, COVCKD, COVDIAB <br>
 
 <a href="#main_list"> Back to list </a> 
+
+
 <br>
 <br>
 <br>
-<a name="t7"></a><hr />
+<a name="t2_5"></a><hr />
 <br>
 <br>
 <br>
@@ -222,10 +230,11 @@ Study variables: study entry date, covariates at baseline <br>
 *****<I>COMP</I> may vary in values of Composites (i.e. “5: 1 OR 3”, “6: 1 OR 2”,..)
 
 <a href="#main_list"> Back to list </a> 
-<hr />
 
-
-<a name="t3"></a><hr />
+<br>
+<br>
+<br>
+<a name="t2_6"></a><hr />
 <br>
 <br>
 <br>
@@ -281,7 +290,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 <br>
 
 
-<a name="t5"></a><hr />
+<a name="t2_7"></a><hr />
 <br>
 <br>
 <br>
