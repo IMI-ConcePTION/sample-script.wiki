@@ -1,4 +1,4 @@
-## <a name="inter_list"></a> Data model of intermediate datasets
+## <a name="main_list"></a> Data model of intermediate datasets
 <br>
 
 ### Intermediate datasets
@@ -44,7 +44,7 @@ UO: each person_id for each different name_event
 </tbody>
 </table>
 
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 
 
 <br>
@@ -84,7 +84,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 ** <I>TYPE</I> may be equal to: narrow or broad
 
 
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -138,7 +138,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 *<I>OUTCOME</I> may be equal to: ALI, ANAPHYL <br>
 ** <I>TYPE</I> may be equal to: narrow or broad
 
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -194,7 +194,7 @@ Unit of observation: all PERSONS
 </tbody>
 </table>
 
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -263,7 +263,7 @@ Study variables: study entry date, covariates at baseline <br>
 </table>
 **** <i>COVARIATE</I> in CV, COVCOPD, COVCKD, COVDIAB <br>
 
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 <br>
 <br>
 <br>
@@ -306,7 +306,7 @@ Study variables: study entry date, covariates at baseline <br>
 </table> 
 *****<I>COMP</I> may vary in values of Composites (i.e. “5: 1 OR 3”, “6: 1 OR 2”,..)
 
-<a href="#inter_list"> Back to list </a> 
+<a href="#main_list"> Back to list </a> 
 <hr />
 
 
