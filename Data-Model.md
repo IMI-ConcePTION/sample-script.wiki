@@ -40,7 +40,6 @@ This page described the data models of such datasets. Datasets are divided into 
 
 
 <ul>
-<li>...</li>
 <li><a href="#t3_1">D3_events_<i>OUTCOME_TYPE</i>.RData</a></li>
 <li><a href="#t3_2">D3_study_population_DP.RData</a></li>
 </ul>
