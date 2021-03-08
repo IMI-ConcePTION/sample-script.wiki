@@ -57,7 +57,7 @@ This page described the data models of such datasets. Datasets are divided into 
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ALI_narrowcode_counts2018.csv)
 
-UO: each <I>CODVAR</I> for each <I>meaning_of_event</I>
+Unit of observation: each <I>CODVAR</I> for each <I>meaning_of_event</I>
 
 For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each YEAR in the study period, this table counts the occurrence of each code, stratified per meaning
 <table>
@@ -88,7 +88,7 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)
 
-UO: Exclusion criteria applied
+Unit of observation: Exclusion criteria applied
 
 Every row refers to an exclusion criterion
 <table>
@@ -162,7 +162,7 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)
 
-UO: each age band
+Unit of observation: each age band
 
 Occurrences of agebands at study entry, for all the population
 <table>
@@ -221,7 +221,7 @@ Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_ANAPHYL.csv)
 
-UO: algorithm (component and non-component)
+Unit of observation: algorithm (component and non-component)
 
 <table>
 <thead>
@@ -384,7 +384,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 [Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
 
-UO: each person_id for each different name_event
+Unit of observation: each person_id for each different name_event
 
 <table>
 <thead>
