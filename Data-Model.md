@@ -55,7 +55,7 @@ This page described the data models of such datasets. Datasets are divided into 
 
   #### D4_<i>CONCEPTSET</i>code_counts<i>YEAR</i>.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_ALI_narrowcode_counts2018.csv)
+[Example]()
 
 Unit of observation: each <I>CODVAR</I> for each <I>meaning_of_event</I>
 
@@ -86,7 +86,7 @@ For each <I>CONCEPSET</I>**, for each type (among narrow and possible), for each
 
  #### FlowChart.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/FlowChart.csv)
+[Example]()
 
 Unit of observation: Exclusion criteria applied
 
@@ -127,7 +127,7 @@ Every row refers to an exclusion criterion
 
   #### D4_descriptive_dataset_age.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_age.csv)
+[Example]()
 
 Descriptive of age at study entry, for all the population
 <table>
@@ -160,7 +160,7 @@ Max: <br>maximum of age distribution</td><td>	Statistical value of distribution<
 
   #### D4_descriptive_dataset_ageband.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_ageband.csv)
+[Example]()
 
 Unit of observation: each age band
 
@@ -189,7 +189,7 @@ Occurrences of agebands at study entry, for all the population
 
  #### D4_descriptive_dataset_covariate.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_descriptive_dataset_covariate.csv)
+[Example]()
 
 Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 <table>
@@ -219,7 +219,7 @@ Occurrences of <I>COVARIATES<I>*** at study entry, in all the population
 
  #### D4_algorithm_comparison_<i>OUTCOME</i>.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_algorithm_comparison_ANAPHYL.csv)
+[Example]()
 
 Unit of observation: algorithm (component and non-component)
 
@@ -275,7 +275,7 @@ number: number in according with algB</td><td>	Number of algorithm corresponding
 
  #### D3_beyond_HOSP_PC_components_<i>OUTCOME</i>.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D3_beyond_HOSP_PC_components_ANAPHYL.csv) <br>
+[Example]()
 
 For each <i>OUTCOME</i>* this table counts the subjects who are picked by whichever combination of type (among narrow and possible) and meaning. This component analysis is complementary to the component specified in the SAP, which cannot be applied since we have no DAP with both PC and HOSP
 
@@ -306,7 +306,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 
  #### D4_persontime_ALL_OUTCOMES_year.csv
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_export/D4_persontime_ALL_OUTCOMES_year.csv)
+[Example]()
 
 <table>
 <thead>
@@ -340,7 +340,7 @@ For each <i>OUTCOME</i>* this table counts the subjects who are picked by whiche
 
 #### D3_components_<i>OUTCOME</i>.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_components_ANAPHYL.RData)
+[Example]()
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY).
 
@@ -382,7 +382,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 #### D3_events_ALL_OUTCOMES.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ALL_OUTCOMES.RData)
+[Example]()
 
 Unit of observation: each person_id for each different name_event
 
@@ -416,7 +416,7 @@ Unit of observation: each person_id for each different name_event
 
 #### D3_selection_criteria.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_selection_criteria.RData)
+[Example]()
 
 Unit of observation: all PERSONS
 
@@ -474,7 +474,7 @@ Unit of observation: all PERSONS
 
 #### D3_study_population_covariates.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_covariates.RData)
+[Example]()
 
 Unit of observation: persons in the study population <br>
 Observations: once <br>
@@ -511,7 +511,7 @@ Study variables: study entry date, covariates at baseline <br>
 
 #### D4_algorithm_comparison_<i>OUTCOMES</I>_intermediate.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D4_algorithm_comparison_ANAPHYL_intermediate.RData)
+[Example]()
 
 <table>
 <thead>
@@ -555,7 +555,7 @@ Study variables: study entry date, covariates at baseline <br>
 
 #### D3_events_<i>OUTCOME_TYPE</i>.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_events_ANAPHYL_possible.RData)
+[Example]()
 
 For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of lookback (YYYY-1) and during first study year (YYYY)
 
@@ -611,7 +611,7 @@ For each <I>OUTCOME</I>* in <I>TYPE</I>** and in HOSP and PC, during one year of
 
 #### D3_study_population_DP.RData
 
-[Example](https://github.com/IMI-ConcePTION/sample-script/blob/main/g_intermediate/D3_study_population_DP.RData)
+[Example]()
 
 All <i>DP</i> variables at study entry of all PERSONS in study 
 <table>
